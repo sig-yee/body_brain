@@ -1,14 +1,9 @@
 /**
  * body.js — 서바이벌 모드 일반맵 전용 멘헤라 AI 신체(Embodiment) 서버
+ *           (재료·건축은 OP /give·/setblock·/fill, 식사·이동·피격·리스폰은 서바이벌)
  *
  * 필요 패키지 설치:
  *   npm install express mineflayer mineflayer-pathfinder minecraft-data vec3
- *
- * 특징:
- * - OP 치트(/gamemode, /fill, /setblock, /tp, /summon)를 전혀 사용하지 않고
- *   순수 서바이벌 모드 + 굴곡 있는 일반 지형에서 이동·채굴·건축·식사·접촉/회피를 수행합니다.
- * - GET  /sense : 체력, 배고픔, 햇빛(세로토닌 원천), 플레이어 거리(외로움/충동), 고통 횟수, 인벤토리 반환
- * - POST /act   : brain.py가 플루칙 역합성 + 1~5단계 상태 모델로 결정한 3D 창작/행동 실행
  */
 
 const express = require('express');
@@ -20,37 +15,88 @@ const app = express();
 app.use(express.json());
 
 // ============================================================================
-// 1. 마인크래프트 서바이벌 서버 접속 설정
+// 1. 마인크래프트 서버 접속 설정
 // ============================================================================
 const BOT_CONFIG = {
   host: 'localhost',
   port: 25565,
   username: 'Menhera_Core',
-  version: '1.20.4' // 사용 중인 서버 버전에 맞게 수정
+  version: '1.20.4'
 };
 
 const bot = mineflayer.createBot(BOT_CONFIG);
 bot.loadPlugin(pathfinder);
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// ============================================================================
+// 2. OP 커맨드 유틸리티
+// ============================================================================
+const opCmd = (cmd) => bot.chat(cmd.startsWith('/') ? cmd : '/' + cmd);
+
+async function giveItem(name, count = 64) {
+  opCmd(`/give ${bot.username} ${name} ${count}`);
+  await sleep(200);
+}
+
+async function setBlock(x, y, z, block) {
+  opCmd(`/setblock ${x} ${y} ${z} ${block}`);
+  await sleep(120);
+}
+
+async function fillBlocks(x1, y1, z1, x2, y2, z2, block) {
+  // keep 모드: 기존 블록은 보존하고 공기만 채움
+  opCmd(`/fill ${x1} ${y1} ${z1} ${x2} ${y2} ${z2} ${block} keep`);
+  await sleep(150);
+}
+
+async function clearBlock(x, y, z) {
+  opCmd(`/setblock ${x} ${y} ${z} air`);
+  await sleep(100);
+}
+
+async function updateSpawnPoint() {
+  if (!bot.entity) return;
+  const p = bot.entity.position.floored();
+  opCmd(`/spawnpoint ${bot.username} ${p.x} ${p.y} ${p.z}`);
+}
+
+// 감정 → 건축 재료 매핑 (시각적 정서 표현)
+function pickMaterial(emotionName) {
+  const map = {
+    '고독감':   ['stone', 'cobblestone', 'deepslate'],
+    '절망':     ['sand', 'gravel', 'dirt'],
+    '불안':     ['dirt', 'gravel'],
+    '공포':     ['dirt', 'gravel'],
+    '인정 욕구': ['oak_planks', 'sandstone', 'oak_log'],
+    '사랑':     ['oak_planks', 'sandstone'],
+    '낙관':     ['oak_planks', 'sandstone'],
+    '고독욕':   ['stone', 'cobblestone'],
+    '질투':     ['stone', 'cobblestone'],
+    '공격성':   ['cobblestone', 'deepslate'],
+    '굴욕감':   ['stone', 'cobblestone'],
+    '우려':     ['cobblestone', 'dirt'],
+  };
+  const list = map[emotionName] || ['dirt', 'oak_planks', 'stone'];
+  return list[Math.floor(Math.random() * list.length)];
+}
+
+// ============================================================================
+// 3. 전역 상태
+// ============================================================================
 let mcData = null;
 let defaultMovements = null;
 let isBusy = false;
+let firstSpawn = true;
 
-// 1~5단계 실험 보고서와 연동되는 감각 버퍼
 const sensoryBuffer = {
   recentHurtCount: 0,
   lastHealth: 20,
-  placedBlocks: [], // 자신이 쌓은 블록 좌표 기록 (붕괴/파괴 행동 시 활용)
+  placedBlocks: [],
   lastActionStatus: 'idle'
 };
 
-// 서바이벌에서 채굴·건축 재료로 우선 활용할 일반 지형 블록 목록
-const GATHERABLE_BLOCKS = [
-  'dirt', 'grass_block', 'cobblestone', 'stone', 'sand', 'gravel',
-  'oak_log', 'birch_log', 'spruce_log', 'oak_planks', 'sandstone', 'deepslate'
-];
-
-// 인벤토리에서 건축 재료로 설치할 수 있는 블록 키워드 (도구·음식 제외)
+// 인벤토리에서 설치 가능한 블록 판별용 (sense 응답 building_blocks_count에 사용)
 const NON_PLACEABLE_KEYWORDS = [
   'sword', 'pickaxe', 'axe', 'shovel', 'hoe', 'bow', 'arrow', 'apple',
   'bread', 'beef', 'porkchop', 'chicken', 'mutton', 'cod', 'salmon',
@@ -59,21 +105,37 @@ const NON_PLACEABLE_KEYWORDS = [
   'raw_', 'ingot', 'nugget', 'seed', 'bone', 'string', 'feather', 'leather'
 ];
 
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-
 // ============================================================================
-// 2. 봇 이벤트 & 감각 수집
+// 4. 봇 이벤트
 // ============================================================================
-bot.on('spawn', () => {
+bot.on('spawn', async () => {
   mcData = require('minecraft-data')(bot.version);
   defaultMovements = new Movements(bot, mcData);
-  defaultMovements.canDig = true;
-  defaultMovements.allow1by1towers = true;
-  defaultMovements.scafoldingBlocks = []; // 필요 시 인벤토리 블록으로 자동 보충
+  defaultMovements.canDig = false;
+  defaultMovements.allow1by1towers = false;
+  defaultMovements.scafoldingBlocks = [];
   bot.pathfinder.setMovements(defaultMovements);
 
   sensoryBuffer.lastHealth = bot.health ?? 20;
-  console.log('>>> [신체] Menhera_Core가 서바이벌 일반 지형에 눈을 떴습니다.');
+  console.log('>>> [신체] Menhera_Core가 눈을 떴습니다.');
+
+  await sleep(1500);
+
+  // 최초 로그인 시에만 지급 (리스폰마다 중복 지급 방지)
+  if (firstSpawn) {
+    firstSpawn = false;
+    await giveItem('cooked_beef', 8);
+    await giveItem('dirt', 64);
+    await giveItem('oak_planks', 64);
+  }
+
+  await updateSpawnPoint();
+});
+
+bot.on('death', () => {
+  sensoryBuffer.recentHurtCount += 3;
+  isBusy = false;
+  console.log('>>> [신체] 사망 — 리스폰 대기');
 });
 
 bot.on('health', () => {
@@ -84,17 +146,11 @@ bot.on('health', () => {
   sensoryBuffer.lastHealth = cur;
 });
 
-bot.on('death', () => {
-  sensoryBuffer.recentHurtCount += 3;
-  isBusy = false;
-  console.log('>>> [신체] 사망 발생 — 리스폰 대기 중');
-});
-
 bot.on('kicked', (reason) => console.error('[신체 퇴장]', reason));
 bot.on('error', (err) => console.error('[신체 오류]', err));
 
 // ============================================================================
-// 3. 서바이벌 지형·인벤토리 유틸리티
+// 5. 유틸리티
 // ============================================================================
 function getNearestPlayerInfo() {
   let nearest = null;
@@ -135,20 +191,24 @@ function getSkyLightLevel() {
   const pos = bot.entity.position.floored();
   const block = bot.blockAt(pos);
   if (!block) return 0;
-  // 낮 시간대 + 하늘 노출도 조합 (0.0 ~ 1.0)
   const timeOfDay = bot.time.timeOfDay % 24000;
   const isDay = timeOfDay >= 0 && timeOfDay < 12500;
   const rawSky = typeof block.skyLight === 'number' ? block.skyLight : (isDay ? 12 : 2);
   return Number(Math.min(1, Math.max(0, (rawSky / 15) * (isDay ? 1.0 : 0.25))).toFixed(2));
 }
 
-// 일반 지형에서 (x, z) 좌표의 실제 지표면 블록 찾기
-function findSurfaceBlock(x, z, refY) {
-  for (let y = refY + 5; y >= refY - 6; y--) {
-    const b = bot.blockAt(new Vec3(x, y, z));
-    const above = bot.blockAt(new Vec3(x, y + 1, z));
-    if (b && b.boundingBox === 'block' && above && above.name === 'air') {
-      return b;
+// (x, z) 주변에서 실제 지표면 블록 찾기. radius>0 이면 주변 반경까지 탐색
+function findSurfaceBlock(x, z, refY, radius = 0) {
+  for (let dx = -radius; dx <= radius; dx++) {
+    for (let dz = -radius; dz <= radius; dz++) {
+      for (let y = refY + 5; y >= refY - 6; y--) {
+        const px = x + dx, pz = z + dz;
+        const b = bot.blockAt(new Vec3(px, y, pz));
+        const above = bot.blockAt(new Vec3(px, y + 1, pz));
+        if (b && b.boundingBox === 'block' && above && above.name === 'air') {
+          return b;
+        }
+      }
     }
   }
   return null;
@@ -182,174 +242,109 @@ async function moveToNear(x, y, z, range = 2, timeoutMs = 8000) {
   });
 }
 
-async function equipAnyBuildingBlock() {
-  const items = getPlaceableInventoryItems();
-  if (items.length === 0) return null;
-  // 수량이 가장 많은 블록을 우선 선택
-  items.sort((a, b) => b.count - a.count);
-  await bot.equip(items[0], 'hand');
-  return items[0];
-}
-
-async function safePlaceOn(referenceBlock, faceVector = new Vec3(0, 1, 0)) {
-  const item = await equipAnyBuildingBlock();
-  if (!item || !referenceBlock) return false;
-
-  try {
-    await bot.placeBlock(referenceBlock, faceVector);
-    const placedPos = referenceBlock.position.plus(faceVector);
-    sensoryBuffer.placedBlocks.push(placedPos);
-    if (sensoryBuffer.placedBlocks.length > 60) {
-      sensoryBuffer.placedBlocks.shift();
-    }
-    return true;
-  } catch (err) {
-    return false;
-  }
-}
-
 // ============================================================================
-// 4. 서바이벌 행동 구현체 (창발적 3D 표현)
+// 6. 행동 구현
 // ============================================================================
 
-// A. 자원 채굴 (서바이벌에서 건축 재료를 직접 확보)
-async function actGatherBlocks(count = 4) {
-  if (!mcData) return;
-  const blockIds = GATHERABLE_BLOCKS
-    .map((name) => mcData.blocksByName[name]?.id)
-    .filter(Boolean);
-
-  const targets = bot.findBlocks({
-    matching: blockIds,
-    maxDistance: 14,
-    count: Math.min(8, count + 2)
-  });
-
-  let mined = 0;
-  for (const pos of targets) {
-    if (mined >= count) break;
-    const block = bot.blockAt(pos);
-    if (!block || !bot.canDigBlock(block)) continue;
-    // 발밑 바로 아래 블록은 낙사 방지를 위해 제외
-    if (pos.equals(bot.entity.position.floored().offset(0, -1, 0))) continue;
-
-    const reached = await moveToNear(pos.x, pos.y, pos.z, 3, 5000);
-    if (!reached) continue;
-
-    try {
-      await bot.dig(block);
-      mined += 1;
-      await sleep(250);
-    } catch (_) {
-      // 채굴 실패 시 다음 블록으로 진행
-    }
-  }
+// A. 자원 확보 → /give 즉시 지급
+async function actGatherBlocks(count = 4, emotionName = '반추적 혼돈') {
+  const mat = pickMaterial(emotionName);
+  await giveItem(mat, Math.min(64, count * 16));
 }
 
-// B. 서바이벌 식사 (배고픔 관리)
+// B. 식사 (서바이벌 유지 — 배고픔의 의미)
 async function actEatFood() {
-  const foods = getFoodItems();
+  let foods = getFoodItems();
+  if (foods.length === 0) {
+    await giveItem('cooked_beef', 4);
+    await sleep(300);
+    foods = getFoodItems();
+  }
   if (foods.length === 0) return false;
   try {
     await bot.equip(foods[0], 'hand');
     await bot.consume();
     return true;
-  } catch (_) {
-    return false;
-  }
+  } catch (_) { return false; }
 }
 
-// C. 기형적 탑 쌓기 (집착 / 경계 / 고독감 → 수직적 랜드마크 생성)
-async function actBuildMonolith(intensity) {
-  const height = Math.max(2, Math.min(6, Math.round(intensity)));
-  const totalBlocks = getPlaceableInventoryItems().reduce((s, i) => s + i.count, 0);
-  if (totalBlocks < height) {
-    await actGatherBlocks(height - totalBlocks + 2);
-  }
-
+// C. 수직 기둥 → /fill
+async function actBuildMonolith(intensity, emotionName = '고독감') {
+  const height = Math.max(2, Math.min(10, Math.round(intensity) + 2));
   const base = bot.entity.position.floored();
   const tx = base.x + Math.floor(Math.random() * 7) - 3;
   const tz = base.z + Math.floor(Math.random() * 7) - 3;
-  const surface = findSurfaceBlock(tx, tz, base.y);
-  if (!surface) return;
+  const surface = findSurfaceBlock(tx, tz, base.y, 1);
+  if (!surface) { bot.chat('[...] 지을 땅이 없다.'); return; }
 
-  await moveToNear(surface.position.x, surface.position.y + 1, surface.position.z, 2, 6000);
+  const mat = pickMaterial(emotionName);
+  const x = surface.position.x, z = surface.position.z;
+  const y1 = surface.position.y + 1;
+  const y2 = y1 + height - 1;
 
-  let currentRef = surface;
+  await moveToNear(x, surface.position.y + 1, z, 3, 5000);
+  await fillBlocks(x, y1, z, x, y2, z, mat);
+
   for (let i = 0; i < height; i++) {
-    const ok = await safePlaceOn(currentRef, new Vec3(0, 1, 0));
-    if (!ok) break;
-    const nextPos = currentRef.position.offset(0, 1, 0);
-    await sleep(180);
-    currentRef = bot.blockAt(nextPos);
-    if (!currentRef) break;
+    sensoryBuffer.placedBlocks.push(new Vec3(x, y1 + i, z));
+    if (sensoryBuffer.placedBlocks.length > 60) sensoryBuffer.placedBlocks.shift();
   }
+  bot.chat(`[${emotionName}] ${mat} ${height}층을 세웠다.`);
+  await updateSpawnPoint();
 }
 
-// D. 폐쇄적 방어벽 / 고치 건축 (불안 / 공포 / 고독욕 / 반추)
-async function actBuildCocoon(intensity) {
+// D. 고치 → 주변 링 /setblock
+async function actBuildCocoon(intensity, emotionName = '불안') {
+  const mat = pickMaterial(emotionName);
   const wallCount = Math.max(3, Math.min(8, Math.round(intensity)));
-  const totalBlocks = getPlaceableInventoryItems().reduce((s, i) => s + i.count, 0);
-  if (totalBlocks < wallCount) {
-    await actGatherBlocks(wallCount - totalBlocks + 2);
-  }
-
   const center = bot.entity.position.floored();
-  // 자기 주변 2칸 반경에 불규칙한 울타리/벽을 쌓아 외부와 단절
-  const ringOffsets = [
-    [2, 0], [-2, 0], [0, 2], [0, -2],
-    [2, 1], [-2, -1], [1, 2], [-1, -2]
-  ];
+  const ring = [[2,0],[-2,0],[0,2],[0,-2],[2,1],[-2,-1],[1,2],[-1,-2]];
 
   let placed = 0;
-  for (const [dx, dz] of ringOffsets) {
+  for (const [dx, dz] of ring) {
     if (placed >= wallCount) break;
-    const surf = findSurfaceBlock(center.x + dx, center.z + dz, center.y);
+    const surf = findSurfaceBlock(center.x + dx, center.z + dz, center.y, 1);
     if (!surf) continue;
-    if (await safePlaceOn(surf, new Vec3(0, 1, 0))) {
-      placed += 1;
-      await sleep(160);
-    }
+    const x = surf.position.x, y = surf.position.y + 1, z = surf.position.z;
+    await setBlock(x, y, z, mat);
+    sensoryBuffer.placedBlocks.push(new Vec3(x, y, z));
+    if (sensoryBuffer.placedBlocks.length > 60) sensoryBuffer.placedBlocks.shift();
+    placed += 1;
   }
+  bot.chat(`[${emotionName}] ${mat}로 ${placed}개의 벽을 세웠다.`);
+  await updateSpawnPoint();
 }
 
-// E. 흔적 흩뿌리기 (슬픔 / 비탄 / 인정 욕구 → 배회하며 불규칙한 표식 배치)
-async function actScatterTrace(intensity) {
+// E. 흔적 흩뿌리기
+async function actScatterTrace(intensity, emotionName = '절망') {
+  const mat = pickMaterial(emotionName);
   const drops = Math.max(2, Math.min(5, Math.round(intensity)));
-  const totalBlocks = getPlaceableInventoryItems().reduce((s, i) => s + i.count, 0);
-  if (totalBlocks < drops) {
-    await actGatherBlocks(drops + 1);
-  }
+  const center = bot.entity.position.floored();
 
+  let placed = 0;
   for (let i = 0; i < drops; i++) {
-    const cur = bot.entity.position.floored();
-    const rx = cur.x + Math.floor(Math.random() * 9) - 4;
-    const rz = cur.z + Math.floor(Math.random() * 9) - 4;
-    const surf = findSurfaceBlock(rx, rz, cur.y);
+    const rx = center.x + Math.floor(Math.random() * 9) - 4;
+    const rz = center.z + Math.floor(Math.random() * 9) - 4;
+    const surf = findSurfaceBlock(rx, rz, center.y, 1);
     if (!surf) continue;
-
-    await moveToNear(surf.position.x, surf.position.y + 1, surf.position.z, 2, 5000);
-    await safePlaceOn(surf, new Vec3(0, 1, 0));
-    await sleep(200);
+    const x = surf.position.x, y = surf.position.y + 1, z = surf.position.z;
+    await setBlock(x, y, z, mat);
+    sensoryBuffer.placedBlocks.push(new Vec3(x, y, z));
+    if (sensoryBuffer.placedBlocks.length > 60) sensoryBuffer.placedBlocks.shift();
+    placed += 1;
   }
+  bot.chat(`[${emotionName}] ${placed}개의 흔적을 남겼다.`);
 }
 
-// F. 밀어내기 & 자기 파괴적 해체 (4단계 충동 폭발 / 공격성·질투·붕괴)
+// F. 붕괴 → 자기가 쌓은 것 철거 + 도망
 async function actPushAwayCollapse() {
-  // 1) 자신이 세웠던 블록 중 최근 것 1~2개를 직접 부수며 붕괴 표현
   for (let i = 0; i < 2; i++) {
     const pos = sensoryBuffer.placedBlocks.pop();
     if (!pos) break;
-    const blk = bot.blockAt(pos);
-    if (blk && blk.name !== 'air' && bot.canDigBlock(blk)) {
-      await moveToNear(pos.x, pos.y, pos.z, 3, 4000);
-      try {
-        await bot.dig(blk);
-      } catch (_) {}
-    }
+    await clearBlock(pos.x, pos.y, pos.z);
   }
+  bot.chat('[...] 내가 쌓은 것들을 무너뜨렸다.');
 
-  // 2) 가장 가까운 플레이어 반대 방향으로 도망(단절)
   const player = getNearestPlayerInfo();
   const me = bot.entity.position.floored();
   if (player) {
@@ -358,16 +353,14 @@ async function actPushAwayCollapse() {
     const norm = Math.hypot(dx, dz) || 1;
     const fx = Math.round(me.x + (dx / norm) * 14);
     const fz = Math.round(me.z + (dz / norm) * 14);
-    const surf = findSurfaceBlock(fx, fz, me.y);
-    await moveToNear(fx, surf ? surf.position.y + 1 : me.y, fz, 2, 7000);
+    await moveToNear(fx, me.y, fz, 2, 7000);
   }
 }
 
-// G. 접근 · 매달리기 (5단계 미완의 욕구 U / 외로움 L 해소 시도)
+// G. 접근·매달리기 (5단계 미완의 욕구 U / 외로움 L 해소 시도)
 async function actApproachCling() {
   const player = getNearestPlayerInfo();
   if (!player) {
-    // 플레이어가 없으면 주변을 서성이며 탐색
     const me = bot.entity.position.floored();
     const wx = me.x + Math.floor(Math.random() * 15) - 7;
     const wz = me.z + Math.floor(Math.random() * 15) - 7;
@@ -375,6 +368,7 @@ async function actApproachCling() {
     await moveToNear(wx, surf ? surf.position.y + 1 : me.y, wz, 2, 6000);
     return;
   }
+  bot.chat(`[접근] ${player.username}에게 다가간다. (${player.distance}m)`);
   await moveToNear(player.position.x, player.position.y, player.position.z, 2, 7000);
 }
 
@@ -392,19 +386,14 @@ async function actSeekSunlight() {
     const above = bot.blockAt(surf.position.offset(0, 1, 0));
     const sky = above && typeof above.skyLight === 'number' ? above.skyLight : 0;
     const score = sky * 2 + (surf.position.y - me.y);
-    if (score > bestScore) {
-      bestScore = score;
-      bestPos = surf.position.offset(0, 1, 0);
-    }
+    if (score > bestScore) { bestScore = score; bestPos = surf.position.offset(0, 1, 0); }
   }
 
-  if (bestPos) {
-    await moveToNear(bestPos.x, bestPos.y, bestPos.z, 2, 7000);
-  }
+  if (bestPos) await moveToNear(bestPos.x, bestPos.y, bestPos.z, 2, 7000);
 }
 
 // ============================================================================
-// 5. HTTP API (brain.py <-> body.js 양방향 통신)
+// 7. HTTP API
 // ============================================================================
 app.get('/sense', (req, res) => {
   if (!bot.entity) {
@@ -431,7 +420,6 @@ app.get('/sense', (req, res) => {
     last_action_status: sensoryBuffer.lastActionStatus
   };
 
-  // 읽고 난 고통 카운터 초기화
   sensoryBuffer.recentHurtCount = 0;
   res.json(payload);
 });
@@ -445,33 +433,22 @@ app.post('/act', async (req, res) => {
   sensoryBuffer.lastActionStatus = `running:${action_type}`;
   console.log(`[행동 구현] 감정: ${emotion_name} | 행동: ${action_type} | 강도: ${intensity}`);
 
-  // OP 명령어(/say) 대신 일반 서바이벌 채팅으로 내면 법칙 발화
   if (new_lore) {
     const cleanText = `[${emotion_name || '내면'}] ${new_lore}`.slice(0, 95);
     bot.chat(cleanText);
   }
 
-  // 비동기 실행 (HTTP 타임아웃 방지)
   res.json({ status: 'Accepted', action_type });
 
   try {
-    if (action_type === 'EAT_FOOD') {
-      await actEatFood();
-    } else if (action_type === 'GATHER_BLOCKS') {
-      await actGatherBlocks(Math.max(3, Math.min(6, intensity)));
-    } else if (action_type === 'BUILD_MONOLITH') {
-      await actBuildMonolith(intensity);
-    } else if (action_type === 'BUILD_COCOON') {
-      await actBuildCocoon(intensity);
-    } else if (action_type === 'SCATTER_TRACE') {
-      await actScatterTrace(intensity);
-    } else if (action_type === 'PUSH_AWAY_COLLAPSE') {
-      await actPushAwayCollapse();
-    } else if (action_type === 'APPROACH_CLING') {
-      await actApproachCling();
-    } else if (action_type === 'SEEK_SUNLIGHT') {
-      await actSeekSunlight();
-    }
+    if (action_type === 'EAT_FOOD')                await actEatFood();
+    else if (action_type === 'GATHER_BLOCKS')      await actGatherBlocks(Math.max(3, Math.min(6, intensity)), emotion_name);
+    else if (action_type === 'BUILD_MONOLITH')     await actBuildMonolith(intensity, emotion_name);
+    else if (action_type === 'BUILD_COCOON')       await actBuildCocoon(intensity, emotion_name);
+    else if (action_type === 'SCATTER_TRACE')      await actScatterTrace(intensity, emotion_name);
+    else if (action_type === 'PUSH_AWAY_COLLAPSE') await actPushAwayCollapse();
+    else if (action_type === 'APPROACH_CLING')     await actApproachCling();
+    else if (action_type === 'SEEK_SUNLIGHT')      await actSeekSunlight();
     sensoryBuffer.lastActionStatus = `done:${action_type}`;
   } catch (err) {
     console.error('[행동 실행 오류]', err.message);
@@ -482,5 +459,5 @@ app.post('/act', async (req, res) => {
 });
 
 app.listen(3000, () => {
-  console.log('>>> [서바이벌 신체 서버] 포트 3000에서 brain.py의 감각 요청 및 행동 명령 대기 중...');
+  console.log('>>> [신체 서버] 포트 3000에서 brain.py의 감각 요청 및 행동 명령 대기 중...');
 });
