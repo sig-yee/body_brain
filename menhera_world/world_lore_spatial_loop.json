@@ -1,0 +1,27 @@
+{
+  "step": 135,
+  "serotonin": 0.289,
+  "loneliness": 1.0,
+  "impulse": 0.0,
+  "unfulfilled_u": 1.0,
+  "kappa": 1.5,
+  "push_cooldown": 4,
+  "seen_revisits": 3,
+  "revisited_at_count": 45,
+  "last_revisit_step": 27,
+  "last_felt_space": {
+    "darkness": 0.0,
+    "enclosure": 0.0,
+    "headroom": 0.007,
+    "gloom": 0.0
+  },
+  "world_lore": [
+    "절망이 흙과 돌의 배열을 비튼다.",
+    "절망이 흙과 돌의 배열을 비튼다.",
+    "절망이 흙과 돌의 배열을 비튼다.",
+    "깊은 흙 속의 불안",
+    "꿈틀거리는 틈새로 불안감을 가득 메웠다.",
+    "지면은 울분으로 터진다.",
+    "비명이 흙 속으로 빠진다."
+  ]
+}

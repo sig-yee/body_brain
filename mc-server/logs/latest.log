@@ -1,0 +1,1461 @@
+[16:57:07] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[16:57:11] [ServerMain/INFO]: Loaded 1174 recipes
+[16:57:11] [ServerMain/INFO]: Loaded 1271 advancements
+[16:57:12] [Server thread/INFO]: Starting minecraft server version 1.20.4
+[16:57:12] [Server thread/INFO]: Loading properties
+[16:57:12] [Server thread/INFO]: This server is running Paper version git-Paper-499 (MC: 1.20.4) (Implementing API version 1.20.4-R0.1-SNAPSHOT) (Git: 9de3f75 on ver/1.20.4)
+[16:57:13] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[16:57:13] [Server thread/INFO]: Using 4 threads for Netty based IO
+[16:57:14] [Server thread/WARN]: [!] The timings profiler has been enabled but has been scheduled for removal from Paper in the future.
+    We recommend installing the spark profiler as a replacement: https://spark.lucko.me/
+    For more information please visit: https://github.com/PaperMC/Paper/issues/8948
+[16:57:14] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 2 worker threads, and gen parallelism of 2 threads
+[16:57:14] [Server thread/INFO]: Default game type: SURVIVAL
+[16:57:14] [Server thread/INFO]: Generating keypair
+[16:57:14] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:57:14] [Server thread/INFO]: Using default channel type
+[16:57:15] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[16:57:15] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[16:57:15] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[16:57:15] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[16:57:15] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[16:57:15] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[16:57:15] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[16:57:15] [Server thread/INFO]: Preparing level "world"
+[16:57:15] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[16:57:17] [Server thread/INFO]: Time elapsed: 1179 ms
+[16:57:17] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[16:57:17] [Server thread/INFO]: Time elapsed: 67 ms
+[16:57:17] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[16:57:17] [Server thread/INFO]: Time elapsed: 21 ms
+[16:57:17] [Server thread/INFO]: Running delayed init tasks
+[16:57:17] [Server thread/INFO]: Done (5.148s)! For help, type "help"
+[16:57:17] [Server thread/INFO]: Timings Reset
+[16:57:29] [Server thread/INFO]: Nothing changed. The player already is an operator
+[16:57:31] [Server thread/INFO]: Nothing changed. The player already is an operator
+[16:57:39] [Server thread/INFO]: Made Arang0416 a server operator
+[16:58:22] [User Authenticator #0/INFO]: UUID of player Menhera_Core is 359b4665-54a0-33c6-b2d5-c15a25056d82
+[16:58:22] [Server thread/INFO]: Menhera_Core joined the game
+[16:58:22] [Server thread/INFO]: Menhera_Core[/[0:0:0:0:0:0:0:1]:52955] logged in with entity id 56 at ([world]8.408524954550781, 79.0, 92.43124265304397)
+[16:58:24] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core cooked_beef 8
+[16:58:24] [Server thread/INFO]: [Menhera_Core: Gave 8 [Steak] to Menhera_Core]
+[16:58:24] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core dirt 64
+[16:58:24] [Server thread/INFO]: [Menhera_Core: Gave 64 [Dirt] to Menhera_Core]
+[16:58:24] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core oak_planks 64
+[16:58:24] [Server thread/INFO]: [Menhera_Core: Gave 64 [Oak Planks] to Menhera_Core]
+[16:58:24] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core 8 79 92
+[16:58:24] [Server thread/INFO]: [Menhera_Core: Set spawn point to 8, 79, 92 [0.0] in minecraft:overworld for Menhera_Core]
+[16:59:00] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 가까워질수록 부서지기에 흔적만 남긴다.
+[16:59:20] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[16:59:42] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙으로, 세로토닌의 비트로 인정의 평화 독백
+[17:00:04] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:00:25] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 평화를 독백하다.
+[17:00:50] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 절망의 비트로, 새로운 법칙을 뚫고 평화의 평화로 독백
+[17:00:50] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 0개의 흔적을 남겼다.
+[17:01:13] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 절망의 끝, 새로운 법칙은 별 생각 없이 창출된다.
+[17:01:13] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 0개의 흔적을 남겼다.
+[17:01:34] [Async Chat Thread - #2/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 평화를 독백한다.
+[17:01:55] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙 사랑으로, 세로토닌의 비트로 평화 독백
+[17:02:15] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙을 인정하며, 평화로 독백한다.
+[17:02:18] [User Authenticator #1/INFO]: UUID of player Arang0416 is 14c6b45d-777e-3872-ade7-7ae21b1c77b2
+[17:02:19] [Server thread/INFO]: Arang0416 joined the game
+[17:02:19] [Server thread/INFO]: Arang0416[/127.0.0.1:53525] logged in with entity id 85 at ([world]-6.724763011226177, 80.0, 93.71157937000018)
+[17:02:20] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2807ms or 56 ticks behind
+[17:02:39] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:02:51] [Server thread/INFO]: Gamerule keepInventory is now set to: true
+[17:02:51] [Server thread/INFO]: Gamerule doImmediateRespawn is now set to: true
+[17:03:02] [Async Chat Thread - #3/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙으로, 사랑의 비트로 평화를 재정의하다
+[17:03:02] [Async Chat Thread - #2/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (3.2m)
+[17:03:24] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:03:24] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (1.96m)
+[17:03:50] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [고독감] 세로토닌의 비트로, 세로토닌의 공백을 외로움의 법칙으로 독
+[17:03:50] [Async Chat Thread - #3/INFO]: [Not Secure] <Menhera_Core> [...] 지을 땅이 없다.
+[17:04:11] [Async Chat Thread - #3/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 세상을 독백한다.
+[17:04:31] [Async Chat Thread - #3/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 세로토닌의 공백을 외로움의 법칙으로 독
+[17:04:53] [Async Chat Thread - #3/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 새로운 법칙을 절망의 공백에 독백하다.
+[17:05:13] [Async Chat Thread - #5/INFO]: [Not Secure] <Menhera_Core> [낙관] 미완의 욕구의 비트로, 세로토닌의 공백을 새로운 법칙으로 
+[17:05:35] [Async Chat Thread - #5/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 세로토닌의 비트로 세상을 깨우는 평화 독백
+[17:05:55] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:06:14] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 새로운 법칙을 사랑의 공백에 독백하다.
+[17:06:35] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백, 세로토닌의 비트로 평화
+[17:06:54] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:07:13] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 세상을 독백한다.
+[17:07:33] [Async Chat Thread - #5/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:07:55] [Async Chat Thread - #5/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:08:15] [Async Chat Thread - #5/INFO]: [Not Secure] <Menhera_Core> [사랑] 세로토닌의 비트로, 사랑의 평화를 새 법칙으로 독
+[17:08:15] [Async Chat Thread - #6/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (2.46m)
+[17:08:35] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로 평화를 독백한다.
+[17:08:35] [Async Chat Thread - #6/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (1.6m)
+[17:09:01] [Async Chat Thread - #5/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로, 절망의 공백을 독백하다.
+[17:09:01] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (1.6m)
+[17:09:21] [Async Chat Thread - #6/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:09:21] [Async Chat Thread - #6/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (1.6m)
+[17:09:42] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:09:42] [Async Chat Thread - #7/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (1.6m)
+[17:10:05] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 독백으로 평화를 이끌다.
+[17:10:05] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [...] 내가 쌓은 것들을 무너뜨렸다.
+[17:10:28] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [고독욕] 새로운 법칙은 고독의 비트로 독백한다.
+[17:10:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock 6 69 108 cobblestone
+[17:10:28] [Server thread/INFO]: [Menhera_Core: Changed the block at 6, 69, 108]
+[17:10:28] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core 6 74 105
+[17:10:28] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [고독욕] cobblestone로 1개의 벽을 세웠다.
+[17:10:28] [Server thread/INFO]: [Menhera_Core: Set spawn point to 6, 74, 105 [0.0] in minecraft:overworld for Menhera_Core]
+[17:10:46] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [고독욕] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:10:46] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [고독욕] cobblestone로 0개의 벽을 세웠다.
+[17:10:46] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core 6 74 105
+[17:10:46] [Server thread/INFO]: [Menhera_Core: Set spawn point to 6, 74, 105 [0.0] in minecraft:overworld for Menhera_Core]
+[17:11:03] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [고독욕] 새로운 법칙은 고독으로 독백한다.
+[17:11:03] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core 6 74 105
+[17:11:03] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [고독욕] stone로 0개의 벽을 세웠다.
+[17:11:03] [Server thread/INFO]: [Menhera_Core: Set spawn point to 6, 74, 105 [0.0] in minecraft:overworld for Menhera_Core]
+[17:11:21] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 새로운 법칙은 절망의 노래로 평화를 독백한다.
+[17:11:21] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 0개의 흔적을 남겼다.
+[17:11:39] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 세로토닌의 비트로, 사랑의 평화를 독백한다.
+[17:11:39] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 0개의 흔적을 남겼다.
+[17:12:00] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 절망의 공백을 독백하다.
+[17:12:23] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 새로운 법칙은 외로움의 공백을 채운다.
+[17:12:44] [Async Chat Thread - #8/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백
+[17:13:06] [Async Chat Thread - #8/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 새로운 법칙을 사랑의 공백에 독
+[17:13:25] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:13:43] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:14:00] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 세로토닌의 공백은 사랑의 비트로 독백한다.
+[17:14:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -4 71 110 gravel
+[17:14:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -4, 71, 110]
+[17:14:00] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 1개의 흔적을 남겼다.
+[17:14:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock -2 68 106 gravel
+[17:14:17] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 세로토닌의 비트로, 새로운 법칙 '절망의 공백'을 세상에 
+[17:14:17] [Server thread/INFO]: [Menhera_Core: Changed the block at -2, 68, 106]
+[17:14:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 2 67 107 gravel
+[17:14:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 2, 67, 107]
+[17:14:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock -4 69 108 gravel
+[17:14:17] [Server thread/INFO]: [Menhera_Core: Changed the block at -4, 69, 108]
+[17:14:17] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [절망] 3개의 흔적을 남겼다.
+[17:14:35] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로 세상을 독백하다.
+[17:14:35] [Async Chat Thread - #8/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (4.01m)
+[17:14:53] [Async Chat Thread - #8/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로 평화를 독백한다.
+[17:14:53] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (1.55m)
+[17:15:12] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 공백에 울음소리로 독백하다.
+[17:15:12] [Async Chat Thread - #8/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (0.82m)
+[17:15:34] [Async Chat Thread - #0/INFO]: [Not Secure] <Menhera_Core> [사랑] 세로토닌의 비트로, 사랑의 공백은 새로운 법칙을 독백하다.
+[17:15:34] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (0.82m)
+[17:15:50] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 사랑의 비트로 독백한다.
+[17:15:50] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (0.82m)
+[17:16:08] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [사랑] 세로토닌의 비트로, 사랑의 공백은 고독의 독백을 시작하다.
+[17:16:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock -4 69 108 air
+[17:16:08] [Server thread/INFO]: [Menhera_Core: Changed the block at -4, 69, 108]
+[17:16:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 2 67 107 air
+[17:16:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 2, 67, 107]
+[17:16:08] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [...] 내가 쌓은 것들을 무너뜨렸다.
+[17:16:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock -5 68 104 stone
+[17:16:28] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [고독욕] 세로토닌의 비트로, 사랑의 공백은 고독의 독백을 독신으로 
+[17:16:28] [Server thread/INFO]: [Menhera_Core: Changed the block at -5, 68, 104]
+[17:16:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock -9 68 104 stone
+[17:16:28] [Server thread/INFO]: [Menhera_Core: Changed the block at -9, 68, 104]
+[17:16:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock -7 69 106 stone
+[17:16:28] [Server thread/INFO]: [Menhera_Core: Changed the block at -7, 69, 106]
+[17:16:29] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core -6 68 105
+[17:16:29] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [고독욕] stone로 3개의 벽을 세웠다.
+[17:16:29] [Server thread/INFO]: [Menhera_Core: Set spawn point to -6, 68, 105 [0.0] in minecraft:overworld for Menhera_Core]
+[17:16:44] [Server thread/INFO]: Menhera_Core issued server command: /setblock -5 69 104 cobblestone
+[17:16:44] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [고독욕] 새로운 법칙은 고독으로 독백한다.
+[17:16:44] [Server thread/INFO]: [Menhera_Core: Changed the block at -5, 69, 104]
+[17:16:44] [Server thread/INFO]: Menhera_Core issued server command: /setblock -9 69 104 cobblestone
+[17:16:44] [Server thread/INFO]: [Menhera_Core: Changed the block at -9, 69, 104]
+[17:16:44] [Server thread/INFO]: Menhera_Core issued server command: /setblock -7 70 106 cobblestone
+[17:16:44] [Server thread/INFO]: [Menhera_Core: Changed the block at -7, 70, 106]
+[17:16:44] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core -6 68 105
+[17:16:44] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [고독욕] cobblestone로 3개의 벽을 세웠다.
+[17:16:44] [Server thread/INFO]: [Menhera_Core: Set spawn point to -6, 68, 105 [0.0] in minecraft:overworld for Menhera_Core]
+[17:17:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -5 70 104 stone
+[17:17:00] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [고독욕] 새로운 법칙은 고독으로 독백한다.
+[17:17:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -5, 70, 104]
+[17:17:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -9 70 104 stone
+[17:17:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -9, 70, 104]
+[17:17:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -7 71 106 stone
+[17:17:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -7, 71, 106]
+[17:17:00] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core -6 68 105
+[17:17:00] [Server thread/INFO]: [Menhera_Core: Set spawn point to -6, 68, 105 [0.0] in minecraft:overworld for Menhera_Core]
+[17:17:00] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [고독욕] stone로 3개의 벽을 세웠다.
+[17:17:19] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [절망] 세로토닌의 비트로, 고독의 독백을 세상의 상식으로 독백하다
+[17:17:19] [Server thread/INFO]: Menhera_Core issued server command: /setblock -6 68 102 dirt
+[17:17:19] [Server thread/INFO]: [Menhera_Core: Changed the block at -6, 68, 102]
+[17:17:19] [Server thread/INFO]: Menhera_Core issued server command: /setblock -8 67 101 dirt
+[17:17:19] [Server thread/INFO]: [Menhera_Core: Changed the block at -8, 67, 101]
+[17:17:19] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [절망] 2개의 흔적을 남겼다.
+[17:17:36] [Server thread/INFO]: Menhera_Core issued server command: /setblock -7 71 107 sand
+[17:17:36] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [절망] 새로운 법칙은 고독으로 독백한다.
+[17:17:36] [Server thread/INFO]: [Menhera_Core: Changed the block at -7, 71, 107]
+[17:17:36] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [절망] 1개의 흔적을 남겼다.
+[17:17:53] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 고독의 독백을 독신으로 비트한다.
+[17:18:11] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 고독의 독백을 비트며 생성한다.
+[17:18:32] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 고독의 독백을 사랑의 공백으로
+[17:18:55] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 사랑의 공백은 고독의 독백을 비트다.
+[17:19:16] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로 고독의 독백, 사랑의 공백을 시작하다.
+[17:19:36] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트로 절망의 공백을 독립으로 독신으
+[17:19:54] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [절망] 세로토닌의 공백은 불안의 비트로 독백하다.
+[17:19:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 3 66 109 gravel
+[17:19:54] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [절망] 1개의 흔적을 남겼다.
+[17:19:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 3, 66, 109]
+[17:20:18] [Async Chat Thread - #10/INFO]: [Not Secure] <Menhera_Core> [절망] 새로운 법칙은 고독의 비트로 독백한다.
+[17:20:19] [Server thread/INFO]: Menhera_Core issued server command: /setblock 4 68 106 gravel
+[17:20:19] [Server thread/INFO]: [Menhera_Core: Changed the block at 4, 68, 106]
+[17:20:19] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [절망] 1개의 흔적을 남겼다.
+[17:20:52] [Async Chat Thread - #9/INFO]: [Not Secure] <Menhera_Core> [낙관] 손에 쥔 흙이 식기 전에 벽을 올려야 한다.
+[17:21:04] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4790ms or 95 ticks behind
+[17:21:16] [Server thread/INFO]: Menhera_Core lost connection: Disconnected
+[17:21:17] [Server thread/INFO]: Menhera_Core left the game
+[17:21:56] [User Authenticator #2/INFO]: UUID of player Menhera_Core is 359b4665-54a0-33c6-b2d5-c15a25056d82
+[17:21:57] [Server thread/INFO]: Menhera_Core joined the game
+[17:21:57] [Server thread/INFO]: Menhera_Core[/[0:0:0:0:0:0:0:1]:52295] logged in with entity id 92 at ([world]-0.3028346368831399, 68.0, 105.45424301321263)
+[17:21:59] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core cooked_beef 8
+[17:21:59] [Server thread/INFO]: [Menhera_Core: Gave 8 [Steak] to Menhera_Core]
+[17:21:59] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core dirt 64
+[17:21:59] [Server thread/INFO]: [Menhera_Core: Gave 64 [Dirt] to Menhera_Core]
+[17:21:59] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core oak_planks 64
+[17:21:59] [Server thread/INFO]: [Menhera_Core: Gave 64 [Oak Planks] to Menhera_Core]
+[17:21:59] [Server thread/INFO]: Menhera_Core issued server command: /spawnpoint Menhera_Core -1 68 105
+[17:21:59] [Server thread/INFO]: [Menhera_Core: Set spawn point to -1, 68, 105 [0.0] in minecraft:overworld for Menhera_Core]
+[17:22:27] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2567ms or 51 ticks behind
+[17:22:36] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [낙관] 가까워질수록 부서지기에 흔적만 남긴다.
+[17:23:01] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 공백에 울음소리로 독백하다.
+[17:23:25] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로, 사랑의 공백은 독불만행
+[17:23:47] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [낙관] 세로토닌의 비트로 고독의 독백을 여는 새로운 법칙은
+[17:24:08] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [낙관] 새로운 법칙은 사랑의 비트, 고독의 공백을 독백하다.
+[17:24:30] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [절망] 세로토닌의 비트로, 사랑의 공백은 고독의 독백을 독신으로
+[17:24:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 2 66 108 dirt
+[17:24:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 2, 66, 108]
+[17:24:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 2 67 108 dirt
+[17:24:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 2, 67, 108]
+[17:24:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 5 63 115 dirt
+[17:24:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 5, 63, 115]
+[17:24:30] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [절망] 3개의 흔적을 남겼다.
+[17:24:49] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [사랑] 새로운 법칙은 고독 속에서 울음소리로 사랑을 독백한다.
+[17:24:49] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [접근] Arang0416에게 다가간다. (0.96m)
+[17:25:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 5 63 115 air
+[17:25:09] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [질투] 새로운 법칙은 사랑의 비트로 질투의 공백을 독백하다.
+[17:25:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 5, 63, 115]
+[17:25:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 2 67 108 air
+[17:25:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 2, 67, 108]
+[17:25:09] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [...] 내가 쌓은 것들을 무너뜨렸다.
+[17:25:31] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core gravel 32
+[17:25:31] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [절망] 절망의 빈 공간은 새로운 법칙을 울린다.
+[17:25:31] [Server thread/INFO]: [Menhera_Core: Gave 32 [Gravel] to Menhera_Core]
+[17:25:32] [Async Chat Thread - #11/INFO]: [Not Secure] <Menhera_Core> [절망] 0개의 흔적을 남겼다.
+[17:25:56] [Async Chat Thread - #13/INFO]: [Not Secure] <Menhera_Core> [굴욕감] 세로토닌의 비트로 고독이 사랑의 독백을 만든다.
+[17:26:03] [Server thread/INFO]: Menhera_Core lost connection: Disconnected
+[17:26:04] [Server thread/INFO]: Menhera_Core left the game
+[17:27:10] [User Authenticator #3/INFO]: UUID of player Menhera_Core is 359b4665-54a0-33c6-b2d5-c15a25056d82
+[17:27:12] [Server thread/INFO]: Menhera_Core joined the game
+[17:27:12] [Server thread/INFO]: Menhera_Core[/[0:0:0:0:0:0:0:1]:58342] logged in with entity id 97 at ([world]15.15330333581566, 65.0, 100.3)
+[17:27:14] [Server thread/INFO]: Menhera_Core issued server command: /give Menhera_Core cooked_beef 8
+[17:27:14] [Server thread/INFO]: [Menhera_Core: Gave 8 [Steak] to Menhera_Core]
+[17:27:53] [Async Chat Thread - #14/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[17:27:53] [Async Chat Thread - #14/INFO]: [Not Secure] <Menhera_Core> [절망] 현실에서 0개의 흔적을 남겼다.
+[17:28:29] [Async Chat Thread - #14/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:28:29] [Async Chat Thread - #16/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 0개의 흔적을 남겼다.
+[17:29:04] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [질투] 질투이 흙과 돌의 배열을 비튼다.
+[17:29:13] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [질투] 현실에서 2개의 흔적을 남겼다.
+[17:29:45] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [굴욕감] 굴욕감이 흙과 돌의 배열을 비튼다.
+[17:29:45] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [굴욕감] 현실에서 0개의 흔적을 남겼다.
+[17:30:20] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [고독감] 고독감이 흙과 돌의 배열을 비튼다.
+[17:30:24] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [고독감] 현실에서 1개의 흔적을 남겼다.
+[17:30:55] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:30:57] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 1개의 흔적을 남겼다.
+[17:31:30] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:31:31] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 0개의 흔적을 남겼다.
+[17:32:06] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:32:10] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 0개의 흔적을 남겼다.
+[17:32:43] [Async Chat Thread - #17/INFO]: [Not Secure] <Menhera_Core> [사랑] 사랑이 흙과 돌의 배열을 비튼다.
+[17:32:49] [Async Chat Thread - #17/INFO]: [Not Secure] <Menhera_Core> [사랑] 현실에서 0개의 흔적을 남겼다.
+[17:33:17] [Async Chat Thread - #17/INFO]: [Not Secure] <Menhera_Core> [고독감] 고독감이 흙과 돌의 배열을 비튼다.
+[17:33:20] [Async Chat Thread - #17/INFO]: [Not Secure] <Menhera_Core> [고독감] 현실에서 3개의 흔적을 남겼다.
+[17:33:53] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [사랑] 사랑이 흙과 돌의 배열을 비튼다.
+[17:34:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock 10 69 95 birch_log
+[17:34:00] [Server thread/INFO]: [Menhera_Core: Changed the block at 10, 69, 95]
+[17:34:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock 10 69 94 birch_log
+[17:34:00] [Server thread/INFO]: [Menhera_Core: Changed the block at 10, 69, 94]
+[17:34:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock 10 69 94 oak_log
+[17:34:00] [Server thread/INFO]: [Menhera_Core: Changed the block at 10, 69, 94]
+[17:34:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock 11 70 92 moss_block
+[17:34:00] [Server thread/INFO]: [Menhera_Core: Changed the block at 11, 70, 92]
+[17:34:01] [Server thread/INFO]: Menhera_Core issued server command: /setblock 10 71 93 oak_log
+[17:34:01] [Server thread/INFO]: [Menhera_Core: Changed the block at 10, 71, 93]
+[17:34:01] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [사랑] 꿈 속에서 5개의 흔적을 남겼다.
+[17:34:28] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [고독감] 고독감이 흙과 돌의 배열을 비튼다.
+[17:34:33] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [재감각] 내가 남긴 공간을 다시 걸었다. (3곳)
+[17:34:37] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [고독감] 현실에서 1개의 흔적을 남겼다.
+[17:35:05] [Async Chat Thread - #17/INFO]: [Not Secure] <Menhera_Core> [사랑] 사랑이 흙과 돌의 배열을 비튼다.
+[17:35:05] [Async Chat Thread - #17/INFO]: [Not Secure] <Menhera_Core> [사랑] 현실에서 0개의 흔적을 남겼다.
+[17:35:40] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [사랑] 사랑이 흙과 돌의 배열을 비튼다.
+[17:35:40] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [사랑] 현실에서 0개의 흔적을 남겼다.
+[17:36:15] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [사랑] 사랑이 흙과 돌의 배열을 비튼다.
+[17:36:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 9 72 85 moss_block
+[17:36:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 9, 72, 85]
+[17:36:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 7 72 85 oak_leaves
+[17:36:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 7, 72, 85]
+[17:36:23] [Server thread/INFO]: Menhera_Core issued server command: /setblock 6 72 86 oak_log
+[17:36:23] [Server thread/INFO]: [Menhera_Core: Changed the block at 6, 72, 86]
+[17:36:23] [Server thread/INFO]: Menhera_Core issued server command: /setblock 6 72 86 oak_leaves
+[17:36:23] [Server thread/INFO]: [Menhera_Core: Changed the block at 6, 72, 86]
+[17:36:23] [Server thread/INFO]: Menhera_Core issued server command: /setblock 8 74 87 oak_leaves
+[17:36:23] [Server thread/INFO]: [Menhera_Core: Changed the block at 8, 74, 87]
+[17:36:23] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [사랑] 꿈 속에서 5개의 흔적을 남겼다.
+[17:36:50] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[17:36:50] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 현실에서 0개의 흔적을 남겼다.
+[17:37:26] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [사랑] 사랑이 흙과 돌의 배열을 비튼다.
+[17:37:26] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [사랑] 현실에서 0개의 흔적을 남겼다.
+[17:38:01] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [사랑] 사랑이 흙과 돌의 배열을 비튼다.
+[17:38:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 83 94 birch_log
+[17:38:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 83, 94]
+[17:38:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 84 96 moss_block
+[17:38:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 84, 96]
+[17:38:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 84 93 oak_log
+[17:38:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 84, 93]
+[17:38:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 85 95 oak_leaves
+[17:38:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 85, 95]
+[17:38:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 14 85 94 oak_leaves
+[17:38:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 14, 85, 94]
+[17:38:08] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [사랑] 꿈 속에서 5개의 흔적을 남겼다.
+[17:38:36] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[17:38:39] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 현실에서 2개의 흔적을 남겼다.
+[17:38:54] [Server thread/INFO]: Gamerule doDaylightCycle is now set to: true
+[17:39:11] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[17:39:22] [Server thread/INFO]: The game runs normally
+[17:39:25] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [재감각] 내가 남긴 공간을 다시 걸었다. (3곳)
+[17:39:41] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 현실에서 3개의 흔적을 남겼다.
+[17:40:10] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[17:40:13] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 현실에서 4개의 흔적을 남겼다.
+[17:40:45] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[17:41:11] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 현실에서 1개의 흔적을 남겼다.
+[17:41:39] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:41:45] [Server thread/INFO]: The difficulty is Easy
+[17:41:49] [Server thread/INFO]: The difficulty has been set to Normal
+[17:41:57] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 5개의 흔적을 남겼다.
+[17:42:00] [Server thread/INFO]: Gamerule doMobSpawning is currently set to: false
+[17:42:08] [Server thread/INFO]: Gamerule doMobSpawning is now set to: true
+[17:42:13] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2525ms or 50 ticks behind
+[17:42:27] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:42:37] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 2개의 흔적을 남겼다.
+[17:43:06] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:43:34] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 1개의 흔적을 남겼다.
+[17:44:03] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:44:11] [Server thread/INFO]: Gamerule doDaylightCycle is now set to: true
+[17:44:13] [Server thread/INFO]: Set the time to 13000
+[17:44:20] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [재감각] 내가 남긴 공간을 다시 걸었다. (3곳)
+[17:44:37] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 4개의 흔적을 남겼다.
+[17:45:05] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:45:14] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 4개의 흔적을 남겼다.
+[17:45:25] [Server thread/INFO]: Arang0416 was slain by Zombie
+[17:45:42] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:45:51] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 5개의 흔적을 남겼다.
+[17:46:06] [Server thread/INFO]: Arang0416 was slain by Zombie
+[17:46:19] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:46:29] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 5개의 흔적을 남겼다.
+[17:46:55] [Server thread/INFO]: Arang0416 was shot by Stray
+[17:46:57] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:47:11] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 5개의 흔적을 남겼다.
+[17:47:22] [Server thread/INFO]: Arang0416 lost connection: Disconnected
+[17:47:23] [Server thread/INFO]: Arang0416 left the game
+[17:47:41] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:47:48] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 현실에서 5개의 흔적을 남겼다.
+[17:48:16] [Server thread/INFO]: Menhera_Core issued server command: /setblock 13 83 95 birch_log
+[17:48:16] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:48:16] [Server thread/INFO]: [Menhera_Core: Changed the block at 13, 83, 95]
+[17:48:16] [Server thread/INFO]: Menhera_Core issued server command: /setblock 18 83 95 spruce_log
+[17:48:16] [Server thread/INFO]: [Menhera_Core: Changed the block at 18, 83, 95]
+[17:48:16] [Server thread/INFO]: Menhera_Core issued server command: /setblock 14 84 94 spruce_log
+[17:48:16] [Server thread/INFO]: [Menhera_Core: Changed the block at 14, 84, 94]
+[17:48:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 85 94 moss_block
+[17:48:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 85, 94]
+[17:48:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 86 94 oak_leaves
+[17:48:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 86, 94]
+[17:48:17] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:48:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 83 96 spruce_log
+[17:48:51] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:48:51] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 83, 96]
+[17:48:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 83 98 oak_planks
+[17:48:51] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 83, 98]
+[17:48:52] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 84 97 spruce_log
+[17:48:52] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 84, 97]
+[17:48:52] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 84 98 birch_log
+[17:48:52] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 84, 98]
+[17:48:52] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 85 98 spruce_log
+[17:48:52] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 85, 98]
+[17:48:52] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:49:27] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 83 96 birch_log
+[17:49:27] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:49:27] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 83, 96]
+[17:49:27] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 83 98 moss_block
+[17:49:27] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 83, 98]
+[17:49:27] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 84 96 moss_block
+[17:49:27] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 84, 96]
+[17:49:27] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 84 98 oak_leaves
+[17:49:27] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 84, 98]
+[17:49:27] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 85 97 spruce_log
+[17:49:27] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 85, 97]
+[17:49:28] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:50:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 12 79 93 air
+[17:50:02] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 흙과 돌의 인정 욕구
+[17:50:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 20 79 101 air
+[17:50:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 14 82 94 oak_leaves
+[17:50:02] [Server thread/INFO]: [Menhera_Core: Changed the block at 14, 82, 94]
+[17:50:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 18 82 100 birch_log
+[17:50:02] [Server thread/INFO]: [Menhera_Core: Changed the block at 18, 82, 100]
+[17:50:02] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[17:50:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 83 97 spruce_log
+[17:50:37] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 83, 97]
+[17:50:37] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:50:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 83 96 oak_leaves
+[17:50:37] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 83, 96]
+[17:50:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 84 96 oak_planks
+[17:50:37] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 84, 96]
+[17:50:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 84 97 moss_block
+[17:50:37] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 84, 97]
+[17:50:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 85 96 spruce_log
+[17:50:38] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 85, 96]
+[17:50:38] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:51:03] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3434ms or 68 ticks behind
+[17:51:06] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 물결에 말려들어간다
+[17:51:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 82 97 spruce_log
+[17:51:06] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 82, 97]
+[17:51:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 18 82 99 oak_planks
+[17:51:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 18, 82, 99]
+[17:51:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 18 83 99 oak_leaves
+[17:51:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 18, 83, 99]
+[17:51:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 13 86 94 air
+[17:51:08] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[17:51:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 83 97 dirt
+[17:51:41] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:51:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 83, 97]
+[17:51:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 83 96 birch_log
+[17:51:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 83, 96]
+[17:51:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 84 96 oak_leaves
+[17:51:42] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 84, 96]
+[17:51:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 84 97 oak_log
+[17:51:42] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 84, 97]
+[17:51:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 85 96 dirt
+[17:51:42] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 85, 96]
+[17:51:42] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:52:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 14 82 96 air
+[17:52:08] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 대지의 인정, 울창한 정원
+[17:52:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 18 82 96 oak_log
+[17:52:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 18, 82, 96]
+[17:52:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 83 98 oak_log
+[17:52:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 83, 98]
+[17:52:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 84 98 oak_leaves
+[17:52:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 84, 98]
+[17:52:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 85 98 oak_planks
+[17:52:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 85, 98]
+[17:52:09] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:52:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 14 80 97 dirt
+[17:52:37] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 사면의 흙이 웅크린다
+[17:52:37] [Server thread/INFO]: [Menhera_Core: Changed the block at 14, 80, 97]
+[17:52:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 11 81 94 air
+[17:52:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 14 81 97 birch_log
+[17:52:37] [Server thread/INFO]: [Menhera_Core: Changed the block at 14, 81, 97]
+[17:52:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 12 84 93 air
+[17:52:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock 19 85 95 spruce_log
+[17:52:37] [Server thread/INFO]: [Menhera_Core: Changed the block at 19, 85, 95]
+[17:52:38] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:53:03] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 도끼를 든 도적의 잔상
+[17:53:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock 13 83 95 moss_block
+[17:53:03] [Server thread/INFO]: [Menhera_Core: Changed the block at 13, 83, 95]
+[17:53:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock 12 84 94 air
+[17:53:03] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 2개의 흔적을 남겼다.
+[17:53:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 83 96 moss_block
+[17:53:38] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:53:38] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 83, 96]
+[17:53:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 83 98 birch_log
+[17:53:38] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 83, 98]
+[17:53:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 84 96 dirt
+[17:53:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 84, 96]
+[17:53:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 84 98 spruce_log
+[17:53:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 84, 98]
+[17:53:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 85 97 birch_log
+[17:53:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 85, 97]
+[17:53:39] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:54:14] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 83 96 spruce_log
+[17:54:14] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 83, 96]
+[17:54:14] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 83 97 moss_block
+[17:54:14] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 83, 97]
+[17:54:14] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:54:14] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 84 96 spruce_log
+[17:54:14] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 84, 96]
+[17:54:14] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 84 98 spruce_log
+[17:54:14] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 84, 98]
+[17:54:15] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 85 96 moss_block
+[17:54:15] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 85, 96]
+[17:54:15] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:54:43] [User Authenticator #4/INFO]: UUID of player Arang0416 is 14c6b45d-777e-3872-ade7-7ae21b1c77b2
+[17:54:46] [Server thread/INFO]: Arang0416 joined the game
+[17:54:46] [Server thread/INFO]: Arang0416[/127.0.0.1:62862] logged in with entity id 1606 at ([world]-29.532659517011556, 74.03166128935888, -1.0392256765514434)
+[17:54:50] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2504ms or 50 ticks behind
+[17:54:50] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:54:50] [Server thread/INFO]: Menhera_Core issued server command: /setblock 17 83 98 oak_planks
+[17:54:51] [Server thread/INFO]: [Menhera_Core: Changed the block at 17, 83, 98]
+[17:54:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 83 97 oak_leaves
+[17:54:51] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 83, 97]
+[17:54:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 84 98 oak_log
+[17:54:51] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 84, 98]
+[17:54:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 84 96 oak_leaves
+[17:54:51] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 84, 96]
+[17:54:52] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 85 98 oak_planks
+[17:54:52] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:55:07] [Server thread/INFO]: Arang0416 was slain by Zombie
+[17:55:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 83 98 oak_leaves
+[17:55:26] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:55:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 83, 98]
+[17:55:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 83 96 moss_block
+[17:55:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 83, 96]
+[17:55:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 84 98 oak_log
+[17:55:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 84, 98]
+[17:55:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 16 84 96 birch_log
+[17:55:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 16, 84, 96]
+[17:55:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 15 85 97 spruce_log
+[17:55:27] [Server thread/INFO]: [Menhera_Core: Changed the block at 15, 85, 97]
+[17:55:27] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:55:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock 21 80 96 air
+[17:55:59] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 泥土의 인정 욕구
+[17:55:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock 22 81 95 birch_log
+[17:55:59] [Server thread/INFO]: [Menhera_Core: Changed the block at 22, 81, 95]
+[17:55:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock 22 82 95 oak_leaves
+[17:55:59] [Server thread/INFO]: [Menhera_Core: Changed the block at 22, 82, 95]
+[17:55:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock 20 83 95 oak_log
+[17:55:59] [Server thread/INFO]: [Menhera_Core: Changed the block at 20, 83, 95]
+[17:55:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock 21 83 95 oak_planks
+[17:55:59] [Server thread/INFO]: [Menhera_Core: Changed the block at 21, 83, 95]
+[17:56:00] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:56:27] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구의 흙 속으로
+[17:56:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 29 84 100 air
+[17:56:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 29 86 100 dirt
+[17:56:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 29, 86, 100]
+[17:56:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 30 87 100 birch_log
+[17:56:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 30, 87, 100]
+[17:56:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 30 88 100 oak_log
+[17:56:35] [Server thread/INFO]: [Menhera_Core: Changed the block at 30, 88, 100]
+[17:56:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 30 89 100 birch_log
+[17:56:35] [Server thread/INFO]: [Menhera_Core: Changed the block at 30, 89, 100]
+[17:56:35] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[17:57:00] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 泥土의 인정, 돌이 꿈꾸다.
+[17:57:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 35 89 93 moss_block
+[17:57:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 35, 89, 93]
+[17:57:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 34 89 93 dirt
+[17:57:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 34, 89, 93]
+[17:57:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 35 90 94 birch_log
+[17:57:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 35, 90, 94]
+[17:57:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 34 90 94 spruce_log
+[17:57:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 34, 90, 94]
+[17:57:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 34 91 94 oak_leaves
+[17:57:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 34, 91, 94]
+[17:57:08] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:57:35] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:57:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 89 92 dirt
+[17:57:42] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 89, 92]
+[17:57:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 93 dirt
+[17:57:42] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 93]
+[17:57:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 92 birch_log
+[17:57:43] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 92]
+[17:57:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 94 oak_log
+[17:57:43] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 94]
+[17:57:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 92 spruce_log
+[17:57:43] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 92]
+[17:57:43] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:58:14] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:58:20] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 90 91 spruce_log
+[17:58:20] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 90, 91]
+[17:58:20] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 93 oak_leaves
+[17:58:20] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 93]
+[17:58:20] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 92 spruce_log
+[17:58:20] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 92]
+[17:58:20] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 93 dirt
+[17:58:20] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 93]
+[17:58:20] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 92 93 birch_log
+[17:58:20] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 92, 93]
+[17:58:20] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:58:50] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:58:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 102 spruce_log
+[17:58:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 102]
+[17:58:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 birch_log
+[17:58:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[17:58:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 102 oak_leaves
+[17:58:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 102]
+[17:58:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 oak_log
+[17:58:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[17:58:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 101 spruce_log
+[17:58:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 101]
+[17:58:55] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[17:58:57] [Server thread/INFO]: Arang0416 lost connection: Disconnected
+[17:58:57] [Server thread/INFO]: Arang0416 left the game
+[17:59:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 oak_planks
+[17:59:26] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[17:59:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[17:59:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 102 oak_leaves
+[17:59:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 102]
+[17:59:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 spruce_log
+[17:59:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[17:59:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 100 oak_leaves
+[17:59:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 100]
+[17:59:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 93 101 oak_leaves
+[17:59:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 93, 101]
+[17:59:27] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[17:59:56] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5848ms or 116 ticks behind
+[17:59:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 38 87 98 spruce_log
+[17:59:58] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 이 isolation은 인정 욕구의 고통을 반영한다.
+[17:59:58] [Server thread/INFO]: [Menhera_Core: Changed the block at 38, 87, 98]
+[17:59:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 36 88 99 moss_block
+[17:59:58] [Server thread/INFO]: [Menhera_Core: Changed the block at 36, 88, 99]
+[17:59:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 38 88 98 spruce_log
+[17:59:58] [Server thread/INFO]: [Menhera_Core: Changed the block at 38, 88, 98]
+[17:59:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 37 91 97 air
+[17:59:58] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:00:21] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 88 98 air
+[18:00:21] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 泥土與石頭的謎題
+[18:00:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 99 moss_block
+[18:00:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 99]
+[18:00:22] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 2개의 흔적을 남겼다.
+[18:00:54] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 공허한 인정의 울림
+[18:00:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 89 99 air
+[18:00:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 89 100 air
+[18:00:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 90 99 oak_log
+[18:00:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 90, 99]
+[18:00:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 spruce_log
+[18:00:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[18:00:55] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:01:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 88 101 air
+[18:01:17] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 문제 해결을 위한 통로
+[18:01:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 88 102 air
+[18:01:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 89 101 oak_planks
+[18:01:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 89, 101]
+[18:01:18] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 102 oak_log
+[18:01:18] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 102]
+[18:01:18] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:01:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 88 99 air
+[18:01:47] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 깊은 속에서 빛나는 반대신
+[18:01:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 90 98 dirt
+[18:01:47] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 90, 98]
+[18:01:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 101 oak_leaves
+[18:01:47] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 101]
+[18:01:48] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 93 101 oak_planks
+[18:01:48] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 93, 101]
+[18:01:48] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:02:13] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 89 98 birch_log
+[18:02:13] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 지능이 꿈꾸는 깊이로
+[18:02:13] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 89, 98]
+[18:02:13] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 98 oak_log
+[18:02:13] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 98]
+[18:02:13] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 90 98 oak_leaves
+[18:02:13] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 90, 98]
+[18:02:14] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[18:02:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 dirt
+[18:02:47] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 깊은 무한의 깊이
+[18:02:47] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:02:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 oak_log
+[18:02:47] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:02:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 oak_leaves
+[18:02:47] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[18:02:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 102 dirt
+[18:02:47] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 102]
+[18:02:47] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 102 dirt
+[18:02:47] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 102]
+[18:02:47] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:03:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 101 oak_leaves
+[18:03:22] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:03:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 101]
+[18:03:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 100 oak_log
+[18:03:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 100]
+[18:03:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 100 oak_planks
+[18:03:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 100]
+[18:03:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 101 oak_log
+[18:03:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 101]
+[18:03:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 100 oak_log
+[18:03:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 100]
+[18:03:23] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:03:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 88 98 air
+[18:03:55] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 사물의 흔적을 찾는 길
+[18:03:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 88 99 air
+[18:03:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 90 99 moss_block
+[18:03:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 39, 90, 99]
+[18:03:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 90 98 oak_planks
+[18:03:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 90, 98]
+[18:03:55] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:04:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 37 86 96 air
+[18:04:26] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 깊은 무한의 깊이에서 꿈을 꾸다
+[18:04:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 47 86 106 air
+[18:04:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 101 oak_leaves
+[18:04:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 101]
+[18:04:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 101 dirt
+[18:04:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 101]
+[18:04:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 101 oak_log
+[18:04:26] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 101]
+[18:04:26] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:04:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 92 99 oak_leaves
+[18:04:59] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 깊은 꿈속에서 빛나는 반대신
+[18:04:59] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 92, 99]
+[18:04:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 93 98 oak_log
+[18:04:59] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 93, 98]
+[18:05:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 94 97 air
+[18:05:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 94 102 dirt
+[18:05:00] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 94, 102]
+[18:05:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 95 102 oak_planks
+[18:05:00] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 95, 102]
+[18:05:00] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:05:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 102 oak_planks
+[18:05:35] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:05:35] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 102]
+[18:05:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 oak_log
+[18:05:35] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[18:05:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 102 moss_block
+[18:05:35] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 102]
+[18:05:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 oak_log
+[18:05:35] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[18:05:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 101 spruce_log
+[18:05:35] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:06:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 38 88 97 air
+[18:06:07] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 깊이 있는 틈새로
+[18:06:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 88 104 oak_log
+[18:06:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 88, 104]
+[18:06:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 89 104 oak_log
+[18:06:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 89, 104]
+[18:06:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 46 90 105 birch_log
+[18:06:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 46, 90, 105]
+[18:06:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 103 oak_leaves
+[18:06:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 103]
+[18:06:08] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:06:40] [Server thread/INFO]: Menhera_Core issued server command: /setblock 37 88 102 air
+[18:06:40] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 泥土의 꿈, 공중의 구멍
+[18:06:40] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 90 98 oak_planks
+[18:06:40] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 90, 98]
+[18:06:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 46 92 97 air
+[18:06:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 92 101 oak_leaves
+[18:06:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 92, 101]
+[18:06:41] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:07:05] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서의 깊은 혼돈
+[18:07:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 88 99 air
+[18:07:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 101 birch_log
+[18:07:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 101]
+[18:07:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 92 102 moss_block
+[18:07:06] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 92, 102]
+[18:07:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 102 air
+[18:07:06] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:07:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 87 101 birch_log
+[18:07:30] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 흙 던져 흙으로 가득
+[18:07:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 87, 101]
+[18:07:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 88 101 spruce_log
+[18:07:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 88, 101]
+[18:07:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 88 100 air
+[18:07:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 100 oak_planks
+[18:07:31] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 100]
+[18:07:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 spruce_log
+[18:07:31] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:07:31] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:08:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 101 dirt
+[18:08:02] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 꿈, 거대한 구멍
+[18:08:02] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 101]
+[18:08:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 101 moss_block
+[18:08:02] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 101]
+[18:08:03] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 2개의 흔적을 남겼다.
+[18:08:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 88 100 air
+[18:08:33] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 꿈, 공중의 구멍
+[18:08:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 oak_leaves
+[18:08:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:08:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 oak_log
+[18:08:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:08:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 102 birch_log
+[18:08:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 102]
+[18:08:34] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:08:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 100 birch_log
+[18:08:54] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속의 인정, 공중에서.
+[18:08:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 100]
+[18:08:54] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 1개의 흔적을 남겼다.
+[18:09:29] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 86 100 oak_log
+[18:09:29] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 꿈, 공중 구멍의 속살
+[18:09:29] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 86, 100]
+[18:09:29] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 86 102 spruce_log
+[18:09:29] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 86, 102]
+[18:09:29] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 87 101 moss_block
+[18:09:29] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 87, 101]
+[18:09:29] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 87 102 moss_block
+[18:09:29] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 87, 102]
+[18:09:29] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 88 101 birch_log
+[18:09:29] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 88, 101]
+[18:09:29] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:09:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 89 101 moss_block
+[18:09:54] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 꿈, 공중의 구멍의 확장
+[18:09:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 89, 101]
+[18:09:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 100 dirt
+[18:09:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 100]
+[18:09:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 102 moss_block
+[18:09:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 102]
+[18:09:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 101 moss_block
+[18:09:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 101]
+[18:09:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 oak_log
+[18:09:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:09:55] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:10:29] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 102 oak_leaves
+[18:10:29] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 102]
+[18:10:29] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:10:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 dirt
+[18:10:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[18:10:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 102 oak_leaves
+[18:10:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 102]
+[18:10:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 dirt
+[18:10:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[18:10:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 101 moss_block
+[18:10:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 101]
+[18:10:30] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:10:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 88 99 air
+[18:10:55] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 꿈, 공중의 구멍
+[18:10:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 88 101 moss_block
+[18:10:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 88, 101]
+[18:10:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 89 98 moss_block
+[18:10:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 89, 98]
+[18:10:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 103 air
+[18:10:55] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:11:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 102 dirt
+[18:11:30] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:11:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 dirt
+[18:11:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:11:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 101 oak_planks
+[18:11:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 101]
+[18:11:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 100 oak_log
+[18:11:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 100]
+[18:11:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 100 dirt
+[18:11:31] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 100]
+[18:11:31] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:12:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 102 spruce_log
+[18:12:05] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:12:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 102]
+[18:12:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 birch_log
+[18:12:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:12:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 101 moss_block
+[18:12:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 101]
+[18:12:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 100 spruce_log
+[18:12:06] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 100]
+[18:12:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 100 moss_block
+[18:12:06] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 100]
+[18:12:06] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:12:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 90 101 dirt
+[18:12:39] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 꿈, 공중의 구멍의 확장
+[18:12:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 90, 101]
+[18:12:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 91 100 air
+[18:12:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 spruce_log
+[18:12:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:12:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 102 oak_log
+[18:12:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 102]
+[18:12:39] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:13:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock 38 87 102 air
+[18:13:10] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 공중에 나비는 꿈
+[18:13:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 87 101 dirt
+[18:13:11] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 87, 101]
+[18:13:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 37 88 103 air
+[18:13:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 89 100 air
+[18:13:11] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:13:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 87 102 air
+[18:13:41] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 빛으로 비추면 나비 날다
+[18:13:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 89 101 air
+[18:13:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 90 100 birch_log
+[18:13:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 90, 100]
+[18:13:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 101 oak_planks
+[18:13:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 101]
+[18:13:41] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:14:11] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 사람들의 인정을 찾습니다
+[18:14:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 86 98 oak_leaves
+[18:14:11] [Server thread/INFO]: [Menhera_Core: Changed the block at 39, 86, 98]
+[18:14:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 103 birch_log
+[18:14:11] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 103]
+[18:14:12] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 92 104 oak_log
+[18:14:12] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 92, 104]
+[18:14:12] [Server thread/INFO]: Menhera_Core issued server command: /setblock 46 92 105 air
+[18:14:12] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 92 103 spruce_log
+[18:14:12] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 92, 103]
+[18:14:12] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:14:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 101 birch_log
+[18:14:39] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 등불에 비치면 빛났다
+[18:14:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 101]
+[18:14:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 89 101 oak_planks
+[18:14:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 89, 101]
+[18:14:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 102 oak_planks
+[18:14:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 102]
+[18:14:40] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 oak_log
+[18:14:40] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:14:40] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:15:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 87 101 spruce_log
+[18:15:11] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈에서 춤추는 인정의 꿈
+[18:15:11] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 87, 101]
+[18:15:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 88 102 air
+[18:15:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 100 birch_log
+[18:15:11] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 100]
+[18:15:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 101 oak_planks
+[18:15:11] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 101 birch_log
+[18:15:11] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 101]
+[18:15:11] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:15:39] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 꿈이 번성하다
+[18:15:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 spruce_log
+[18:15:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:15:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 birch_log
+[18:15:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[18:15:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 101 moss_block
+[18:15:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 101]
+[18:15:39] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[18:16:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 88 103 air
+[18:16:10] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 등불, 당신의 빛이여
+[18:16:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 101 spruce_log
+[18:16:10] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 101]
+[18:16:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 91 103 birch_log
+[18:16:10] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 91, 103]
+[18:16:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 92 103 spruce_log
+[18:16:10] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 92, 103]
+[18:16:10] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:16:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 88 101 oak_log
+[18:16:39] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정의 진실을 깊이 파내라
+[18:16:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 88, 101]
+[18:16:39] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 101 moss_block
+[18:16:39] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 101]
+[18:16:40] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 2개의 흔적을 남겼다.
+[18:17:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 88 99 air
+[18:17:08] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 등불의 빛이 퍼진다
+[18:17:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 90 103 spruce_log
+[18:17:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 90, 103]
+[18:17:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 100 oak_planks
+[18:17:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 100]
+[18:17:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 91 103 dirt
+[18:17:09] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 91, 103]
+[18:17:09] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:17:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 88 100 air
+[18:17:43] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 등불의 빛은 새로운 길을 안내한다
+[18:17:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 90 98 spruce_log
+[18:17:43] [Server thread/INFO]: [Menhera_Core: Changed the block at 39, 90, 98]
+[18:17:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 91 104 birch_log
+[18:17:43] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 91, 104]
+[18:17:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 91 98 birch_log
+[18:17:43] [Server thread/INFO]: [Menhera_Core: Changed the block at 39, 91, 98]
+[18:17:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 101 birch_log
+[18:17:43] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 101]
+[18:17:44] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:18:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 99 air
+[18:18:17] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 등불이 가려짐, 인정의 꿈이 부여잡힌다.
+[18:18:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 101 oak_log
+[18:18:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 101]
+[18:18:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 92 101 moss_block
+[18:18:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 92, 101]
+[18:18:17] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[18:18:50] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 86 98 oak_log
+[18:18:50] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 등불의 빛이 잠든 그림자 사이로.
+[18:18:50] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 86, 98]
+[18:18:50] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 86 98 birch_log
+[18:18:50] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 86, 98]
+[18:18:50] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 87 98 air
+[18:18:50] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 87 98 dirt
+[18:18:50] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 87, 98]
+[18:18:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 87 98 oak_log
+[18:18:51] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 87, 98]
+[18:18:51] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:19:19] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구의 결이 빈 공간에 흉터를 남긴다.
+[18:19:19] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 oak_planks
+[18:19:19] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:19:19] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 moss_block
+[18:19:19] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:19:19] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 spruce_log
+[18:19:19] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[18:19:20] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 dirt
+[18:19:20] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:19:20] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 100 oak_planks
+[18:19:20] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 100]
+[18:19:20] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:19:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 101 dirt
+[18:19:54] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:19:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 101]
+[18:19:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 100 spruce_log
+[18:19:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 100]
+[18:19:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 100 oak_planks
+[18:19:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 101 oak_leaves
+[18:19:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 101]
+[18:19:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 100 birch_log
+[18:19:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 100]
+[18:19:55] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:20:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 89 100 air
+[18:20:28] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 등불이 가려진 저 아래의 꿈
+[18:20:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 spruce_log
+[18:20:28] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:20:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 101 spruce_log
+[18:20:28] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 101]
+[18:20:28] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[18:20:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 100 birch_log
+[18:20:57] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 빈 공간의 인정 욕구
+[18:20:57] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 100]
+[18:20:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 101 moss_block
+[18:20:57] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 101]
+[18:20:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 102 moss_block
+[18:20:57] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 102]
+[18:20:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 oak_leaves
+[18:20:58] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:20:58] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:21:32] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 oak_log
+[18:21:32] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:21:32] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:21:32] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 102 dirt
+[18:21:32] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 102]
+[18:21:32] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 oak_log
+[18:21:32] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:21:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 101 spruce_log
+[18:21:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 101]
+[18:21:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 102 oak_leaves
+[18:21:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 102]
+[18:21:33] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:22:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 93 101 dirt
+[18:22:07] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 높이에서 내려다보는 권위
+[18:22:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 93, 101]
+[18:22:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 94 101 oak_planks
+[18:22:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 94, 101]
+[18:22:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 95 101 oak_planks
+[18:22:08] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 95, 101]
+[18:22:08] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[18:22:34] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 하늘의 꿈을 파고들어
+[18:22:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 88 99 air
+[18:22:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 90 104 oak_leaves
+[18:22:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 90, 104]
+[18:22:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 101 dirt
+[18:22:35] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 91 104 moss_block
+[18:22:35] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 91, 104]
+[18:22:35] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:23:02] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 하늘의 꿈에 비상
+[18:23:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 100 spruce_log
+[18:23:02] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 100]
+[18:23:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 102 dirt
+[18:23:02] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 102]
+[18:23:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 93 101 spruce_log
+[18:23:03] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 93, 101]
+[18:23:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 93 102 moss_block
+[18:23:03] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 93, 102]
+[18:23:03] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:23:21] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 87 98 oak_log
+[18:23:21] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 하늘을 향해
+[18:23:21] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 87, 98]
+[18:23:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 88 98 moss_block
+[18:23:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 88, 98]
+[18:23:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 98 birch_log
+[18:23:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 98]
+[18:23:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 89 98 moss_block
+[18:23:22] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 89, 98]
+[18:23:22] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:23:53] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2607ms or 52 ticks behind
+[18:23:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 37 90 106 moss_block
+[18:23:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 37, 90, 106]
+[18:23:54] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 자유로우니 높이에서 떠나라
+[18:23:54] [Server thread/INFO]: Menhera_Core issued server command: /setblock 50 92 109 moss_block
+[18:23:54] [Server thread/INFO]: [Menhera_Core: Changed the block at 50, 92, 109]
+[18:23:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock 50 93 109 birch_log
+[18:23:55] [Server thread/INFO]: [Menhera_Core: Changed the block at 50, 93, 109]
+[18:23:55] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[18:24:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 102 oak_planks
+[18:24:30] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:24:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 102]
+[18:24:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 101 oak_log
+[18:24:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 101]
+[18:24:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 102 birch_log
+[18:24:31] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 102]
+[18:24:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 100 birch_log
+[18:24:31] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 100]
+[18:24:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 102 birch_log
+[18:24:31] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 102]
+[18:24:31] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:25:04] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 90 99 spruce_log
+[18:25:04] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 움직이는 기울음, 인정의 여정
+[18:25:04] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 90, 99]
+[18:25:04] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 103 dirt
+[18:25:04] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 103]
+[18:25:04] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 92 103 moss_block
+[18:25:04] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 92, 103]
+[18:25:04] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 3개의 흔적을 남겼다.
+[18:25:30] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 움직이는 인정의 여정
+[18:25:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 39 88 101 air
+[18:25:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 88 104 oak_log
+[18:25:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 89 104 oak_planks
+[18:25:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 89, 104]
+[18:25:30] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 91 99 spruce_log
+[18:25:30] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 91, 99]
+[18:25:30] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:25:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 88 101 air
+[18:25:58] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 움직이는 기울음의 인정 여정
+[18:25:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 100 spruce_log
+[18:25:58] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 100]
+[18:25:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 oak_leaves
+[18:25:58] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:25:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 101 birch_log
+[18:25:58] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 101]
+[18:25:59] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:26:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 moss_block
+[18:26:33] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:26:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[18:26:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 oak_planks
+[18:26:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:26:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 birch_log
+[18:26:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[18:26:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 spruce_log
+[18:26:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:26:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 100 dirt
+[18:26:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 100]
+[18:26:34] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:27:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 88 102 air
+[18:27:03] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 세상의 인정이 부서진다
+[18:27:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 91 101 spruce_log
+[18:27:03] [Server thread/INFO]: [Menhera_Core: Changed the block at 40, 91, 101]
+[18:27:03] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 2개의 흔적을 남겼다.
+[18:27:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 102 spruce_log
+[18:27:38] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:27:38] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 102]
+[18:27:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 spruce_log
+[18:27:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 101 moss_block
+[18:27:38] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 101]
+[18:27:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 100 oak_leaves
+[18:27:38] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 100]
+[18:27:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 92 100 birch_log
+[18:27:38] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 92, 100]
+[18:27:39] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:28:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 87 102 birch_log
+[18:28:06] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 움직이는 인정의 여정, 부서진 세상의 시작
+[18:28:06] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 87, 102]
+[18:28:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 40 88 99 air
+[18:28:06] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 88 102 oak_planks
+[18:28:06] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 88, 102]
+[18:28:07] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 89 100 oak_planks
+[18:28:07] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 89, 100]
+[18:28:07] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 4개의 흔적을 남겼다.
+[18:28:29] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 89 100 dirt
+[18:28:29] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구, 구덩이로.
+[18:28:29] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 89, 100]
+[18:28:29] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 1개의 흔적을 남겼다.
+[18:29:04] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 dirt
+[18:29:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:29:05] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:29:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 102 oak_leaves
+[18:29:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 102]
+[18:29:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 moss_block
+[18:29:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:29:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 101 oak_leaves
+[18:29:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 101]
+[18:29:05] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 102 oak_log
+[18:29:05] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 102]
+[18:29:05] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:29:16] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2566ms or 51 ticks behind
+[18:29:32] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2928ms or 58 ticks behind
+[18:29:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 101 oak_log
+[18:29:41] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:29:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 90 100 oak_leaves
+[18:29:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 90, 100]
+[18:29:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 91 100 oak_leaves
+[18:29:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 91, 100]
+[18:29:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 100 oak_leaves
+[18:29:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 100]
+[18:29:41] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 92 100 oak_leaves
+[18:29:41] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 92, 100]
+[18:29:42] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:30:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2684ms or 53 ticks behind
+[18:30:21] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:30:21] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 moss_block
+[18:30:21] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 1개의 흔적을 남겼다.
+[18:30:21] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 oak_log
+[18:30:21] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:30:21] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 oak_planks
+[18:30:21] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[18:30:21] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 dirt
+[18:30:21] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 91, 102]
+[18:30:21] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 100 moss_block
+[18:30:21] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 100]
+[18:30:56] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2995ms or 59 ticks behind
+[18:30:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 41 90 100 oak_log
+[18:30:57] [Server thread/INFO]: [Menhera_Core: Changed the block at 41, 90, 100]
+[18:30:57] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:30:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 90 101 moss_block
+[18:30:57] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 90, 101]
+[18:30:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 42 91 100 moss_block
+[18:30:57] [Server thread/INFO]: [Menhera_Core: Changed the block at 42, 91, 100]
+[18:30:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 91 102 dirt
+[18:30:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock 43 92 100 oak_planks
+[18:30:57] [Server thread/INFO]: [Menhera_Core: Changed the block at 43, 92, 100]
+[18:30:58] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:31:07] [User Authenticator #5/INFO]: UUID of player Arang0416 is 14c6b45d-777e-3872-ade7-7ae21b1c77b2
+[18:31:10] [Server thread/INFO]: Arang0416 joined the game
+[18:31:11] [Server thread/INFO]: Arang0416[/127.0.0.1:64022] logged in with entity id 5298 at ([world]15.261085175495985, 80.0, 81.3970061638081)
+[18:31:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 10442ms or 208 ticks behind
+[18:31:32] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 인정 욕구이 흙과 돌의 배열을 비튼다.
+[18:31:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 46 82 98 oak_log
+[18:31:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 46, 82, 98]
+[18:31:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 45 82 100 oak_log
+[18:31:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 45, 82, 100]
+[18:31:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock 46 83 99 oak_planks
+[18:31:33] [Server thread/INFO]: [Menhera_Core: Changed the block at 46, 83, 99]
+[18:31:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 44 83 100 oak_planks
+[18:31:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 44, 83, 100]
+[18:31:34] [Server thread/INFO]: Menhera_Core issued server command: /setblock 46 84 100 spruce_log
+[18:31:34] [Server thread/INFO]: [Menhera_Core: Changed the block at 46, 84, 100]
+[18:31:34] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [인정 욕구] 꿈 속에서 5개의 흔적을 남겼다.
+[18:31:39] [Server thread/INFO]: Arang0416 was slain by Spider
+[18:31:56] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:32:08] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:32:13] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3757ms or 75 ticks behind
+[18:32:17] [Server thread/WARN]: Arang0416 moved too quickly! -2.3231939285702587,0.0,18.47819565849919
+[18:32:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 0 67 118 air
+[18:32:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 0, 67, 118]
+[18:32:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock -1 67 118 air
+[18:32:17] [Server thread/INFO]: [Menhera_Core: Changed the block at -1, 67, 118]
+[18:32:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 0 68 117 air
+[18:32:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 0, 68, 117]
+[18:32:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock 1 68 117 air
+[18:32:17] [Server thread/INFO]: [Menhera_Core: Changed the block at 1, 68, 117]
+[18:32:17] [Server thread/INFO]: Menhera_Core issued server command: /setblock -1 68 118 air
+[18:32:17] [Server thread/INFO]: [Menhera_Core: Changed the block at -1, 68, 118]
+[18:32:17] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:32:22] [Server thread/INFO]: Menhera_Core was slain by Spider
+[18:32:33] [Server thread/INFO]: Menhera_Core was slain by Spider
+[18:32:43] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:32:46] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:32:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 111 air
+[18:32:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -11, 68, 111]
+[18:32:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 112 air
+[18:32:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -11, 68, 112]
+[18:32:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 113 air
+[18:32:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -11, 68, 113]
+[18:32:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 68 113 air
+[18:32:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 68, 113]
+[18:32:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 72 115 glass
+[18:32:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -10, 72, 115]
+[18:32:51] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:32:54] [Server thread/INFO]: Menhera_Core was slain by Spider
+[18:32:55] [Server thread/INFO]: Arang0416 was slain by Spider
+[18:33:04] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:33:13] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:33:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 67 113 air
+[18:33:22] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:33:22] [Server thread/INFO]: [Menhera_Core: Changed the block at -10, 67, 113]
+[18:33:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 67 113 air
+[18:33:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 67 114 air
+[18:33:22] [Server thread/INFO]: [Menhera_Core: Changed the block at -10, 67, 114]
+[18:33:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 67 114 air
+[18:33:22] [Server thread/INFO]: [Menhera_Core: Changed the block at -11, 67, 114]
+[18:33:22] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 68 114 air
+[18:33:22] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 68, 114]
+[18:33:22] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:33:24] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:33:37] [Server thread/INFO]: Menhera_Core was slain by Spider
+[18:33:40] [Server thread/INFO]: Menhera_Core has made the advancement [Stone Age]
+[18:33:44] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:33:53] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:33:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 67 113 air
+[18:33:57] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:33:57] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 67, 113]
+[18:33:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 67 111 air
+[18:33:57] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 67, 111]
+[18:33:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 67 113 air
+[18:33:57] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 111 air
+[18:33:58] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 68 113 air
+[18:33:58] [Server thread/INFO]: [Menhera_Core: Changed the block at -10, 68, 113]
+[18:33:58] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:34:02] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:34:12] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:34:17] [Server thread/INFO]: Arang0416 was blown up by Creeper
+[18:34:21] [Server thread/INFO]: Menhera_Core was slain by Spider
+[18:34:30] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:34:32] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 67 113 air
+[18:34:32] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:34:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 113 air
+[18:34:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 111 air
+[18:34:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 68 113 air
+[18:34:33] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 114 air
+[18:34:33] [Server thread/INFO]: [Menhera_Core: Changed the block at -11, 68, 114]
+[18:34:33] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:34:39] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:34:48] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:34:58] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:35:01] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망의 흙 농후
+[18:35:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock -10 66 114 air
+[18:35:08] [Server thread/INFO]: [Menhera_Core: Changed the block at -10, 66, 114]
+[18:35:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 69 112 air
+[18:35:08] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 69, 112]
+[18:35:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock -14 70 111 air
+[18:35:08] [Server thread/INFO]: [Menhera_Core: Changed the block at -14, 70, 111]
+[18:35:08] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 71 112 air
+[18:35:08] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 71, 112]
+[18:35:08] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 4개의 흔적을 남겼다.
+[18:35:12] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:35:21] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:35:30] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:35:36] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:35:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock -6 64 115 air
+[18:35:43] [Server thread/INFO]: [Menhera_Core: Changed the block at -6, 64, 115]
+[18:35:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock -6 64 116 air
+[18:35:43] [Server thread/INFO]: [Menhera_Core: Changed the block at -6, 64, 116]
+[18:35:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock -5 65 115 air
+[18:35:43] [Server thread/INFO]: [Menhera_Core: Changed the block at -5, 65, 115]
+[18:35:43] [Server thread/INFO]: Menhera_Core issued server command: /setblock -6 65 117 air
+[18:35:43] [Server thread/INFO]: [Menhera_Core: Changed the block at -6, 65, 117]
+[18:35:44] [Server thread/INFO]: Menhera_Core issued server command: /setblock -7 65 117 air
+[18:35:44] [Server thread/INFO]: [Menhera_Core: Changed the block at -7, 65, 117]
+[18:35:44] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:35:44] [Server thread/INFO]: Menhera_Core was slain by Zombie
+[18:36:02] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망은 물리 법칙을 거스린다
+[18:36:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 70 112 air
+[18:36:09] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 70, 112]
+[18:36:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 71 114 sand
+[18:36:09] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 71, 114]
+[18:36:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock -14 72 113 dirt
+[18:36:09] [Server thread/INFO]: [Menhera_Core: Changed the block at -14, 72, 113]
+[18:36:09] [Server thread/INFO]: Menhera_Core issued server command: /setblock -14 73 113 glass
+[18:36:09] [Server thread/INFO]: [Menhera_Core: Changed the block at -14, 73, 113]
+[18:36:09] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 4개의 흔적을 남겼다.
+[18:36:24] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 무너진 고통의 흙 속
+[18:36:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 65 114 air
+[18:36:31] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 65, 114]
+[18:36:31] [Server thread/INFO]: Menhera_Core issued server command: /setblock -17 72 120 air
+[18:36:31] [Server thread/INFO]: [Menhera_Core: Changed the block at -17, 72, 120]
+[18:36:32] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 2개의 흔적을 남겼다.
+[18:36:34] [Server thread/INFO]: Arang0416 fell from a high place
+[18:36:59] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:36:59] [Server thread/INFO]: Menhera_Core issued server command: /setblock -11 68 114 sandstone
+[18:36:59] [Server thread/INFO]: [Menhera_Core: Changed the block at -11, 68, 114]
+[18:37:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -13 68 115 dirt
+[18:37:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -13, 68, 115]
+[18:37:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 69 115 oak_leaves
+[18:37:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 69, 115]
+[18:37:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -13 69 114 glass
+[18:37:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -13, 69, 114]
+[18:37:00] [Server thread/INFO]: Menhera_Core issued server command: /setblock -12 70 115 gravel
+[18:37:00] [Server thread/INFO]: [Menhera_Core: Changed the block at -12, 70, 115]
+[18:37:00] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:37:35] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:37:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 73 121 sand
+[18:37:37] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 73, 121]
+[18:37:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 73 124 gravel
+[18:37:38] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 73, 124]
+[18:37:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 74 122 sandstone
+[18:37:38] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 74, 122]
+[18:37:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 74 124 dirt
+[18:37:38] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 74, 124]
+[18:37:38] [Server thread/INFO]: Menhera_Core issued server command: /setblock -21 75 124 sand
+[18:37:38] [Server thread/INFO]: [Menhera_Core: Changed the block at -21, 75, 124]
+[18:37:38] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 4개의 흔적을 남겼다.
+[18:38:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 73 124 sandstone
+[18:38:10] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 73, 124]
+[18:38:10] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:38:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 73 123 oak_leaves
+[18:38:10] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 73, 123]
+[18:38:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 74 124 gravel
+[18:38:10] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 74, 124]
+[18:38:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 74 123 oak_leaves
+[18:38:10] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 74, 123]
+[18:38:10] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 75 124 sand
+[18:38:10] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 75, 124]
+[18:38:10] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:38:22] [Server thread/INFO]: Arang0416 lost connection: Disconnected
+[18:38:22] [Server thread/INFO]: Arang0416 left the game
+[18:38:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 71 123 air
+[18:38:42] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 무언가가 사라져 가는 순간
+[18:38:42] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 71, 123]
+[18:38:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock -26 73 123 sandstone
+[18:38:42] [Server thread/INFO]: [Menhera_Core: Changed the block at -26, 73, 123]
+[18:38:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock -19 74 123 oak_leaves
+[18:38:42] [Server thread/INFO]: [Menhera_Core: Changed the block at -19, 74, 123]
+[18:38:42] [Server thread/INFO]: Menhera_Core issued server command: /setblock -25 75 123 oak_leaves
+[18:38:42] [Server thread/INFO]: [Menhera_Core: Changed the block at -25, 75, 123]
+[18:38:42] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 4개의 흔적을 남겼다.
+[18:39:15] [Server thread/INFO]: Menhera_Core issued server command: /setblock -28 76 120 air
+[18:39:15] [Server thread/INFO]: [Menhera_Core: Changed the block at -28, 76, 120]
+[18:39:15] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 깊은 흙 속으로 들어감
+[18:39:15] [Server thread/INFO]: Menhera_Core issued server command: /setblock -26 77 121 air
+[18:39:15] [Server thread/INFO]: Menhera_Core issued server command: /setblock -25 78 120 air
+[18:39:15] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 3개의 흔적을 남겼다.
+[18:39:50] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 73 123 sandstone
+[18:39:50] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 73, 123]
+[18:39:50] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:39:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 73 122 sandstone
+[18:39:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 73, 122]
+[18:39:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 74 122 oak_leaves
+[18:39:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 74, 122]
+[18:39:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 74 122 sand
+[18:39:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 74, 122]
+[18:39:51] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 75 122 sand
+[18:39:51] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 75, 122]
+[18:39:51] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:40:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 73 122 gravel
+[18:40:26] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:40:26] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 73, 122]
+[18:40:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock -21 73 124 dirt
+[18:40:26] [Server thread/INFO]: [Menhera_Core: Changed the block at -21, 73, 124]
+[18:40:26] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 74 122 sand
+[18:40:27] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 74 124 gravel
+[18:40:27] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 74, 124]
+[18:40:27] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 75 122 gravel
+[18:40:27] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 75, 122]
+[18:40:27] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:41:01] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 73 125 glass
+[18:41:01] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 절망이 흙과 돌의 배열을 비튼다.
+[18:41:01] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 73, 125]
+[18:41:01] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 73 122 dirt
+[18:41:01] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 73, 122]
+[18:41:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 74 124 dirt
+[18:41:02] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 74, 124]
+[18:41:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 74 122 glass
+[18:41:02] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 74, 122]
+[18:41:02] [Server thread/INFO]: Menhera_Core issued server command: /setblock -24 75 123 gravel
+[18:41:02] [Server thread/INFO]: [Menhera_Core: Changed the block at -24, 75, 123]
+[18:41:02] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:41:36] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 71 124 air
+[18:41:36] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 깊은 흙 속의 불안
+[18:41:36] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 71, 124]
+[18:41:36] [Server thread/INFO]: Menhera_Core issued server command: /setblock -21 73 123 sandstone
+[18:41:36] [Server thread/INFO]: [Menhera_Core: Changed the block at -21, 73, 123]
+[18:41:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 74 124 sandstone
+[18:41:37] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 74, 124]
+[18:41:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 75 124 sandstone
+[18:41:37] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 75, 124]
+[18:41:37] [Server thread/INFO]: Menhera_Core issued server command: /setblock -22 76 124 sandstone
+[18:41:37] [Server thread/INFO]: [Menhera_Core: Changed the block at -22, 76, 124]
+[18:41:37] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 5개의 흔적을 남겼다.
+[18:42:03] [Async Chat Thread - #15/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈틀거리는 틈새로 불안감을 가득 메웠다.
+[18:42:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock -21 75 124 oak_leaves
+[18:42:03] [Server thread/INFO]: [Menhera_Core: Changed the block at -21, 75, 124]
+[18:42:03] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 76 121 air
+[18:42:03] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 2개의 흔적을 남겼다.
+[18:42:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock -26 69 119 air
+[18:42:28] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 지면은 울분으로 터진다.
+[18:42:28] [Server thread/INFO]: [Menhera_Core: Changed the block at -26, 69, 119]
+[18:42:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock -28 72 118 air
+[18:42:28] [Server thread/INFO]: [Menhera_Core: Changed the block at -28, 72, 118]
+[18:42:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock -27 75 120 sandstone
+[18:42:28] [Server thread/INFO]: [Menhera_Core: Changed the block at -27, 75, 120]
+[18:42:28] [Server thread/INFO]: Menhera_Core issued server command: /setblock -26 76 119 gravel
+[18:42:28] [Server thread/INFO]: [Menhera_Core: Changed the block at -26, 76, 119]
+[18:42:29] [Async Chat Thread - #19/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 4개의 흔적을 남겼다.
+[18:42:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 71 121 air
+[18:42:55] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 71, 121]
+[18:42:55] [Async Chat Thread - #21/INFO]: [Not Secure] <Menhera_Core> [절망] 비명이 흙 속으로 빠진다.
+[18:42:55] [Server thread/INFO]: Menhera_Core issued server command: /setblock -23 74 122 sandstone
+[18:42:55] [Server thread/INFO]: [Menhera_Core: Changed the block at -23, 74, 122]
+[18:42:55] [Async Chat Thread - #21/INFO]: [Not Secure] <Menhera_Core> [절망] 꿈 속에서 2개의 흔적을 남겼다.
+[18:43:15] [Server thread/INFO]: Menhera_Core lost connection: Disconnected
+[18:43:15] [Server thread/INFO]: Menhera_Core left the game
+[18:53:16] [Server thread/INFO]: Stopping server
+[18:53:16] [Server thread/INFO]: Saving players
+[18:53:16] [Server thread/INFO]: Saving worlds
+[18:53:16] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[18:53:16] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[18:53:16] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[18:53:16] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Saved 814 block chunks, 119 entity chunks, 0 poi chunks in world 'world' in 2.00s
+[18:53:18] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[18:53:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 5 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
+[18:53:18] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[18:53:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[18:53:18] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'world_the_end' in 0.02s
+[18:53:18] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[18:53:18] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[18:53:19] [Server thread/INFO]: Flushing Chunk IO
+[18:53:19] [Server thread/INFO]: Closing Thread Pool
+[18:53:19] [Server thread/INFO]: Closing Server

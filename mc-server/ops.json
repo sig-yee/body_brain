@@ -1,0 +1,20 @@
+[
+  {
+    "uuid": "359b4665-54a0-33c6-b2d5-c15a25056d82",
+    "name": "Menhera_Core",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "3b595535-bf41-3d18-bff3-693f1ee4af2c",
+    "name": "Other_Core",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "14c6b45d-777e-3872-ade7-7ae21b1c77b2",
+    "name": "Arang0416",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]
